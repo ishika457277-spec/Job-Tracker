@@ -1,125 +1,125 @@
-Job digest 2026-11-28: 30 shown (327 more held for tomorrow)
+Job digest 2026-11-29: 30 shown (297 more held for tomorrow)
 
-Planning, Monitoring and Evaluation Specialist UNV - United Nations Volunteers Panama City Junior Closes 07 Dec 2026 - StandbyRoster
-[rules 8] location unspecified; title: monitoring and evaluation, evaluation specialist
-https://standbyroster.org/job/93156
+Associate Protection Officer (Child protection), F - ImpactRoles
+[rules 5] location unspecified; title: child protection
+https://impactroles.org/jobs/associate-protection-officer-child-protection-f-at-unrwa-288324
 
-Planning, Monitoring and Evaluation Specialist, Panama City UNFPA - United Nations Population Fund Panama City, Panama - StandbyRoster
-[rules 8] location unspecified; title: monitoring and evaluation, evaluation specialist
-https://standbyroster.org/job/92976
+Field Research Coordinator - Eastern Africa, Lodwar, Kenya - UNjobs
+[rules 5] location unspecified; title: field research
+https://unjobs.org/vacancies/1795928521913
 
-Planning, Monitoring and Evaluation Specialist - ChangemakerHQ
-[rules 8] location unspecified; title: monitoring and evaluation, evaluation specialist
-https://changemakerhq.org/jobs/planning-monitoring-and-evaluation-specialist-unv-41163
+Associate Protection Officer (Child protection), F - UNjobs
+[rules 5] location unspecified; title: child protection
+https://unjobs.org/vacancies/1795932043548
 
-Digital Web Research Analyst - Veeam Software (USA)
-[rules 5] remote; title: research, analyst
-https://jobicy.com/jobs/157638-digital-web-research-analyst
+Monitoring & Evaluation Associate (G6), Baidoa - Humanitaire Jobs
+[rules 4] location unspecified; title: evaluation associate
+https://www.humanitairejobs.org/en/job/pam-jr128548-monitoring-evaluation-associate-g6-baidoa/
 
-Monitoring, Evaluation and Learning Associate - UNjobs
-[rules 5] location unspecified; title: monitoring, evaluation and learning
-https://unjobs.org/vacancies/1795850273940
-
-Data Assistant (M&E) - Humanitaire Jobs
-[rules 5] location unspecified; title: M&E
-https://www.humanitairejobs.org/en/job/devnet-308870-data-assistant-m-e/
-
-Technical AI Governance Researcher - CeSIA
-[rules 5] location unspecified; title: AI governance
-https://cesia.org/en/careers/technical-ai-governance-researcher/
-
-Payroll Tax Analyst - Jamf (USA)
-[rules 4] remote; title: analyst
-https://jobicy.com/jobs/164535-payroll-tax-analyst
-
-Financial Analyst - Jamf (USA)
-[rules 4] remote; title: analyst
-https://jobicy.com/jobs/164528-financial-analyst-7
-
-Finance & Strategy Analyst, Product - Coinbase (Anywhere in the World)
-[rules 4] remote; title: analyst
-https://weworkremotely.com/remote-jobs/coinbase-finance-strategy-analyst-product
-
-European Network for AI Safety (ENAIS) - Remote Impact
-[rules 4] location unspecified; title: AI safety
-https://remoteimpact.org/org/european-network-for-ai-safety-enais/
-
-Specialist, Public Health and M&E - GL D - Temporary until December 2027 - French and/or Spanish Desirable, Geneva - UNjobs
-[rules 4] location unspecified; title: M&E
-https://unjobs.org/vacancies/1795842113462
-
-Protection Case Worker - Child Protection, Bekaa, Lebanon - UNjobs
-[rules 4] location unspecified; title: child protection
-https://unjobs.org/vacancies/1795842140941
-
-Data Management and Evaluation Specialist FAO - Food and Agriculture Organization of the United Nations Remote Consultant Closes 11 Dec 2026 - StandbyRoster
-[rules 4] location unspecified; title: evaluation specialist
-https://standbyroster.org/job/93201
-
-Specialist, Public Health and M&E - GL D - Temporary until December 2027 - French and/or Spanish Desirable - ChangemakerHQ
-[rules 4] location unspecified; title: M&E
-https://changemakerhq.org/jobs/specialist-public-health-and-m-e-gl-d-temporary-until-december-2027-french-and-41285
-
-Data Management and Evaluation Specialist - ChangemakerHQ
-[rules 4] location unspecified; title: evaluation specialist
-https://changemakerhq.org/jobs/data-management-and-evaluation-specialist-fao-based-41151
-
-Implementation Research and Learning Advisor - ChangemakerHQ
-[rules 4] location unspecified; title: research and learning
-https://changemakerhq.org/jobs/implementation-research-and-learning-advisor-jhpiego-nairobi-21098
-
-(English C1) Technical Support Consultant, VPS & Trading - SupportYourApp (Cyprus)
+Functional Consultant, EMEA - Zone &#038; Co (Czechia)
 [rules 3] remote; title: consultant
-https://himalayas.app/companies/supportyourapp/jobs/english-c1-technical-support-consultant-vps-trading-8590205293?utm_source=api
+https://jobicy.com/jobs/157879-functional-consultant-emea-2
 
-C Developer Intern (remote work) - TuxCare Inc. (Georgia)
-[rules 3] remote; title: intern
-https://himalayas.app/companies/tuxcare-inc/jobs/c-developer-intern-remote-work?utm_source=api
+Regional Research Economist, Economic Research Bangalore, India Apply - Anthropic (United States; United Kingdom; Canada)
+[rules 3] location: united kingdom; title: research
+https://job-boards.greenhouse.io/anthropic/jobs/5460524008
 
-Workforce Management Planning Analyst - Thumbtack (Philippines)
-[rules 3] remote; title: analyst
-https://jobicy.com/jobs/164562-workforce-management-planning-analyst
+Job call for Project Researcher at Department of Physics, Graduate School of Science, The University of Tokyo - JREC-IN (Japan)
+[rules 3] location: japan; title: researcher, graduate
+https://jrecin.jst.go.jp/seek/SeekJorDetail?id=D126101249
 
-Detection Analyst - Zscaler (Anywhere in the World)
-[rules 3] remote; title: analyst
-https://weworkremotely.com/remote-jobs/zscaler-detection-analyst
+International Policy Intern Proxima Fusion Munich L1 - Impactpool
+[rules 1] location unspecified; title: intern
+https://www.impactpool.org/jobs/1249181
 
-Open Position: Quantum Network Researcher - JREC-IN (Japan)
-[rules 3] location: japan; title: researcher
-https://jrecin.jst.go.jp/seek/SeekJorDetail?id=D126111548
-
-Researcher (Emerging Technology and Industry Practice) - Ada Lovelace Institute
-[rules 1] location unspecified; title: researcher
-https://www.adalovelaceinstitute.org/job/researcher-emerging-technology-and-industry-practice/
-
-Transport Policy Analysts OECD - Organisation for Economic Co-operation and Development Paris PAL4 - Junior level - Impactpool
-[rules 1] location unspecified; title: junior
-https://www.impactpool.org/jobs/1249848
-
-E T Consultant (IT Policy & Compliance) World Bank Group Washington D.C. EC2 - Extended Term Consultant Appointment - Consultancy - Impactpool
+Consultant Programme Policy WFP - World Food Programme Kinshasa Level II - Impactpool
 [rules 1] location unspecified; title: consultant
-https://www.impactpool.org/jobs/1249564
+https://www.impactpool.org/jobs/1249512
 
-Associate, Economics & Policy UNIRMCT - United Nations International Residual Mechanism for Criminal Tribunals Baghdad Mid - Impactpool
+Frontier AI Research Lead - CSET
+[rules 1] location unspecified; title: research
+https://cset.georgetown.edu/job/research-or-senior-fellow-frontier-ai/
+
+National Security Applications of AI Research Lead - CSET
+[rules 1] location unspecified; title: research
+https://cset.georgetown.edu/job/national-security-applications-of-ai-research-lead/
+
+SBC U-Report National Consultant – Peer to Peer HPV Vaccine Demand Generation - 5 months - Uganda, Kampala (remote) #597257 - UNICEF
+[rules 1] location unspecified; title: consultant
+https://jobs.unicef.org/jobs/sbc-u-report-national-consultant-peer-to-peer-hpv-vaccine-demand-generation-5-months-uganda-kampala-remote-597257-uganda
+
+Litigation Fellow Everytown For Gun Safety Hybrid New York, NY Full Time USD $87,500 - $90,000 / year Posted 3 days ago - Idealist
+[rules 1] location unspecified; title: fellow
+https://www.idealist.org/en/nonprofit-job/64ec38d2fc4e426d816daaf7c648932d-litigation-fellow-everytown-for-gun-safety-new-york
+
+Constitutional Law Fellow Everytown For Gun Safety Hybrid New York, NY Full Time USD $87,500 - $90,000 / year Posted 3 days ago - Idealist
+[rules 1] location unspecified; title: fellow
+https://www.idealist.org/en/nonprofit-job/c1675a29126d46fbb59eca7437b0f970-constitutional-law-fellow-everytown-for-gun-safety-new-york
+
+Research Associate Partnership to End Addiction Hybrid New York, NY Part Time USD $33 - $36 / hour Posted 4 days ago - Idealist
+[rules 1] location unspecified; title: research, associate
+https://www.idealist.org/en/nonprofit-job/3f7ccebb22df421d8423ca2e06692d6d-research-associate-partnership-to-end-addiction-new-york
+
+IRB Associate Salus IRB Remote United States Full Time USD $25 - $28 / hour Posted 4 days ago - Idealist
 [rules 1] location unspecified; title: associate
-https://www.impactpool.org/jobs/1248524
+https://www.idealist.org/en/nonprofit-job/92bd5c1a3b0946c7939e646fde293fce-irb-associate-salus-irb-austin
 
-Programme Policy Officer-Planning and Operations UNV - United Nations Volunteers Democratic Republic of Congo Junior - Impactpool
-[rules 1] location unspecified; title: junior
-https://www.impactpool.org/jobs/1250217
+Research Associate II Legal Services Corporation Hybrid Washington, DC Full Time USD $117,898.90 - $122,662.02 / year Posted 4 days ago - Idealist
+[rules 1] location unspecified; title: research, associate
+https://www.idealist.org/en/nonprofit-job/e2c0daab136c400ba915730f81b5f36f-research-associate-ii-legal-services-corporation-washington
 
-Analyst, Economics & Policy UNIRMCT - United Nations International Residual Mechanism for Criminal Tribunals Abidjan Junior - Impactpool
-[rules 1] location unspecified; title: analyst, junior
-https://www.impactpool.org/jobs/1248922
+Junior Research Analyst The Policy and Research Group Hybrid New Orleans, LA Full Time USD $50,000 / year Posted 5 days ago - Idealist
+[rules 1] location unspecified; title: research, analyst
+https://www.idealist.org/en/consultant-job/a11982822e9247a1939a2649cd74c47a-junior-research-analyst-the-policy-and-research-group-new-orleans
 
-Strategic Policy & Coordination Officer WFP - World Food Programme Kinshasa Junior - Impactpool
-[rules 1] location unspecified; title: junior
-https://www.impactpool.org/jobs/1249966
+Research Assistant The Policy and Research Group On-site New Orleans, LA Full Time USD $45,000 / year Posted 5 days ago - Idealist
+[rules 1] location unspecified; title: research, assistant
+https://www.idealist.org/en/consultant-job/d72ff04885c944c9a55b1b10505e980e-research-assistant-the-policy-and-research-group-new-orleans
 
-New job: Policy Coherence and Sustainable Food Systems Consultant UNEP - United Nations Environment Programme Nairobi CON - Impactpool
+Junior Research Analyst: Data Management The Policy and Research Group Hybrid New Orleans, LA Full Time USD $50,000 / year Posted 5 days ago - Idealist
+[rules 1] location unspecified; title: research, analyst
+https://www.idealist.org/en/consultant-job/f4d38c5f8a0c4421b782d436303c50bd-junior-research-analyst-data-management-the-policy-and-research-group-new-orleans
+
+Recruit Graduate Students - Idealist
+[rules 1] location unspecified; title: graduate
+https://www.idealist.org/grad-schools/exhibit
+
+Management Associate The Bergel Institute Remote United States Part Time USD $2,600 / month Posted 3 days ago - Idealist
+[rules 1] location unspecified; title: associate
+https://www.idealist.org/en/nonprofit-job/aaed85371e9245d094d07829528280b9-management-associate-the-bergel-institute-palm-beach-gardens
+
+Analyst – YouthTruth The Center for Effective Philanthropy Hybrid Cambridge, MA Full Time USD $86,660 - $95,350 / year Posted 4 days ago - Idealist
+[rules 1] location unspecified; title: analyst
+https://www.idealist.org/en/nonprofit-job/6852f346c95b432fa5a8b566141feb24-analyst-youthtruth-the-center-for-effective-philanthropy-cambridge
+
+Education & Research - Remote Impact
+[rules 1] location unspecified; title: research
+https://remoteimpact.org/remote-jobs/worldwide/?category=education
+
+Research Engineer, AI Risk Modeling - Remote Impact
+[rules 1] location unspecified; title: research
+https://remoteimpact.org/jobs/research-engineer-ai-risk-modeling-institute-for-security-and-technology-ist/
+
+Program Officer - Remote Impact
+[rules 1] location unspecified; title: program officer
+https://remoteimpact.org/jobs/program-officer-phlourish/
+
+Better Futures Fellowship - Remote Impact
+[rules 1] location unspecified; title: fellowship
+https://remoteimpact.org/jobs/better-futures-fellowship-european-network-for-ai-safety-enais/
+
+Gender Equity Consultant, Communications & Brand - Remote Impact
 [rules 1] location unspecified; title: consultant
-https://www.impactpool.org/jobs/1250483
+https://remoteimpact.org/jobs/gender-equity-consultant-communications-brand-noora-health/
 
-Sources: 154/205 returned listings
-Problems: The Muse (error), Google DeepMind (error), Mistral AI (error), Tech Policy Press (empty), CDT (error), CIGI (error), Observer Research Foundation (error), Takshashila Institution (error), IT for Change (error), 5Rights Foundation (error), Internet Watch Foundation (error), ECPAT International (error), WeProtect Global Alliance (error), Fairplay (error), Childnet (error), Save the Children India (empty), HAQ Centre for Child Rights (error), CRY India (empty), Aarambh India (error), Cyber Peace Foundation (error), Internet Freedom Foundation (error), Teach For India (error), Pratham (error), Atlas AI Institute (error), RSIS (error), ASEAN Secretariat (empty), KISA (error), EngageMedia (error), Government Technology Agency Bhutan (error), National Commission for Women and Children Bhutan (error), Hong Kong Polytechnic University (empty), Tencent Careers (empty), FORUM-ASIA (error), Centre for Independent Journalism Malaysia (empty), Digital Rights Foundation Pakistan (error), World Vision International (error), NCAER (error), IGES Japan (error), Fairwork (error), eSafety Commissioner Australia (error), NSPCC (empty), Civic Tech Guide Jobs (empty), GIJN Jobs (error), On Think Tanks Jobs (error), Ashoka Tech+Society Fellowship (error), NFER Careers (error), NFER Research Associates (error), Asian Development Bank Careers (error)
+Data Management Consultant - Remote Impact
+[rules 1] location unspecified; title: consultant
+https://remoteimpact.org/jobs/data-management-consultant-resolve-to-save-lives/
+
+PLM Data Migration Consultant (70166) - Remote Impact
+[rules 1] location unspecified; title: consultant
+https://remoteimpact.org/jobs/plm-data-migration-consultant-70166-hitachi-digital/
+
+Sources: 146/205 returned listings
+Problems: The Muse (error), Google DeepMind (error), Mistral AI (error), Tech Policy Press (empty), CDT (error), CIGI (error), Observer Research Foundation (error), Takshashila Institution (error), IT for Change (error), 5Rights Foundation (error), Internet Watch Foundation (error), ECPAT International (error), WeProtect Global Alliance (error), Fairplay (error), Childnet (error), Save the Children India (empty), HAQ Centre for Child Rights (error), CRY India (empty), Aarambh India (error), Cyber Peace Foundation (error), Internet Freedom Foundation (error), Teach For India (error), Pratham (error), AI Asia Pacific Institute (error), Atlas AI Institute (error), RSIS (error), ASEAN Secretariat (empty), KISA (error), Daayitwa Nepal (error), EngageMedia (error), Government Technology Agency Bhutan (error), National Commission for Women and Children Bhutan (error), Hong Kong Polytechnic University (empty), Tencent Careers (empty), FORUM-ASIA (error), Centre for Independent Journalism Malaysia (empty), Digital Rights Foundation Pakistan (error), Centre for Policy Research and Governance (error), World Vision International (error), NCAER (error), CAPRI Taiwan (error), IGES Japan (error), Asia House Fellowship (error), Prajnya (error), Fairwork (error), eSafety Commissioner Australia (error), NSPCC (empty), Civic Tech Guide Jobs (empty), IDinsight Careers (error), GIJN Jobs (error), On Think Tanks Jobs (error), Ashoka Tech+Society Fellowship (error), Children's Rights Alliance Careers (error), NFER Careers (error), NFER Research Associates (error), Asian Development Bank Careers (error)
 Skipped (no key): ReliefWeb, Adzuna India, Jooble

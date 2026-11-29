@@ -24,14 +24,14 @@
   "name": "Jobicy",
   "type": "jobicy",
   "status": "ok",
-  "count": 139,
+  "count": 156,
   "error": ""
  },
  {
   "name": "Working Nomads",
   "type": "workingnomads",
   "status": "ok",
-  "count": 37,
+  "count": 36,
   "error": ""
  },
  {
@@ -171,14 +171,14 @@
   "name": "Impactpool",
   "type": "page",
   "status": "ok",
-  "count": 54,
+  "count": 52,
   "error": ""
  },
  {
   "name": "Wantedly",
   "type": "page",
   "status": "ok",
-  "count": 22,
+  "count": 27,
   "error": ""
  },
  {
@@ -283,7 +283,7 @@
   "name": "Pinterest",
   "type": "greenhouse",
   "status": "ok",
-  "count": 165,
+  "count": 164,
   "error": ""
  },
  {
@@ -311,7 +311,7 @@
   "name": "UNICEF",
   "type": "page",
   "status": "ok",
-  "count": 31,
+  "count": 30,
   "error": ""
  },
  {
@@ -382,7 +382,7 @@
   "type": "page",
   "status": "error",
   "count": 0,
-  "error": "HTTPSConnectionPool(host='www.haqcrc.org', port=443): Max retries exceeded with url: /careers/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.haqcrc.org', port=443) at 0x7587a0791790>, 'Con"
+  "error": "HTTP 403 from https://www.haqcrc.org/careers/"
  },
  {
   "name": "CRY India",
@@ -443,9 +443,9 @@
  {
   "name": "AI Asia Pacific Institute",
   "type": "page",
-  "status": "ok",
-  "count": 22,
-  "error": ""
+  "status": "error",
+  "count": 0,
+  "error": "HTTP 403 from https://aiasiapacific.org/get-involved/internships/"
  },
  {
   "name": "Atlas AI Institute",
@@ -548,9 +548,9 @@
  {
   "name": "Daayitwa Nepal",
   "type": "page",
-  "status": "ok",
-  "count": 15,
-  "error": ""
+  "status": "error",
+  "count": 0,
+  "error": "HTTP 403 from https://daayitwa.org/"
  },
  {
   "name": "NKIS Korea",
@@ -592,7 +592,7 @@
   "type": "page",
   "status": "error",
   "count": 0,
-  "error": "HTTPSConnectionPool(host='ncwc.gov.bt', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='ncwc.gov.bt', port=443) at 0x7587a0791d00>, 'Connection to ncw"
+  "error": "HTTPSConnectionPool(host='ncwc.gov.bt', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='ncwc.gov.bt', port=443) at 0x777e60e14230>, 'Connection to ncw"
  },
  {
   "name": "Bhutan Media Foundation",
@@ -765,9 +765,9 @@
  {
   "name": "Centre for Policy Research and Governance",
   "type": "page",
-  "status": "ok",
-  "count": 32,
-  "error": ""
+  "status": "error",
+  "count": 0,
+  "error": "HTTP 403 from https://www.cprgindia.org/careers/"
  },
  {
   "name": "Policy and Research Initiative",
@@ -828,9 +828,9 @@
  {
   "name": "CAPRI Taiwan",
   "type": "page",
-  "status": "ok",
-  "count": 57,
-  "error": ""
+  "status": "error",
+  "count": 0,
+  "error": "HTTP 403 from https://caprifoundation.org/"
  },
  {
   "name": "IGES Japan",
@@ -912,9 +912,9 @@
  {
   "name": "Asia House Fellowship",
   "type": "page",
-  "status": "ok",
-  "count": 44,
-  "error": ""
+  "status": "error",
+  "count": 0,
+  "error": "HTTP 403 from https://www.asiahouse.org/fellowship-programme/"
  },
  {
   "name": "PRIVO",
@@ -926,9 +926,9 @@
  {
   "name": "Prajnya",
   "type": "page",
-  "status": "ok",
-  "count": 40,
-  "error": ""
+  "status": "error",
+  "count": 0,
+  "error": "HTTP 403 from https://www.prajnya.in/about/vacancies"
  },
  {
   "name": "Fairwork",
@@ -1004,14 +1004,14 @@
   "name": "Remote Impact",
   "type": "page",
   "status": "ok",
-  "count": 123,
+  "count": 122,
   "error": ""
  },
  {
   "name": "ImpactRoles",
   "type": "page",
   "status": "ok",
-  "count": 70,
+  "count": 71,
   "error": ""
  },
  {
@@ -1025,7 +1025,7 @@
   "name": "Fast Forward Jobs",
   "type": "page",
   "status": "ok",
-  "count": 48,
+  "count": 50,
   "error": ""
  },
  {
@@ -1039,7 +1039,7 @@
   "name": "UNjobs Monitoring and Evaluation",
   "type": "page",
   "status": "ok",
-  "count": 49,
+  "count": 50,
   "error": ""
  },
  {
@@ -1074,14 +1074,14 @@
   "name": "StandbyRoster Research",
   "type": "page",
   "status": "ok",
-  "count": 87,
+  "count": 86,
   "error": ""
  },
  {
   "name": "Humanitaire Jobs M&E",
   "type": "page",
   "status": "ok",
-  "count": 212,
+  "count": 213,
   "error": ""
  },
  {
@@ -1095,7 +1095,7 @@
   "name": "UN Careers Hub M&E",
   "type": "page",
   "status": "ok",
-  "count": 40,
+  "count": 35,
   "error": ""
  },
  {
@@ -1122,9 +1122,9 @@
  {
   "name": "IDinsight Careers",
   "type": "page",
-  "status": "ok",
-  "count": 57,
-  "error": ""
+  "status": "error",
+  "count": 0,
+  "error": "HTTP 403 from https://www.idinsight.org/about/careers/"
  },
  {
   "name": "WHO Careers",
@@ -1257,7 +1257,7 @@
   "type": "page",
   "status": "error",
   "count": 0,
-  "error": "HTTPSConnectionPool(host='onthinktanks.org', port=443): Read timed out. (read timeout=25)"
+  "error": "HTTP 403 from https://onthinktanks.org/job/"
  },
  {
   "name": "Think Tank Calendar Opportunities",
@@ -1339,9 +1339,9 @@
  {
   "name": "Children's Rights Alliance Careers",
   "type": "page",
-  "status": "ok",
-  "count": 34,
-  "error": ""
+  "status": "error",
+  "count": 0,
+  "error": "HTTP 403 from https://childrensrights.ie/"
  },
  {
   "name": "NSPCC Careers",
@@ -1424,7 +1424,7 @@
   "name": "JREC-IN Research Jobs",
   "type": "page",
   "status": "ok",
-  "count": 104,
+  "count": 105,
   "error": ""
  },
  {
