@@ -1,125 +1,125 @@
-Job digest 2026-12-01: 30 shown (301 more held for tomorrow)
+Job digest 2026-12-03: 30 shown (255 more held for tomorrow)
 
-Monitoring and Evaluation Associate [Open to internal and external applicants], Bishkek - UNjobs
-[rules 8] location unspecified; title: monitoring and evaluation, evaluation associate
-https://unjobs.org/vacancies/1796133645060
+Monitoring and Evaluation Specialist - ChangemakerHQ
+[rules 8] location unspecified; title: monitoring and evaluation, evaluation specialist
+https://changemakerhq.org/jobs/monitoring-and-evaluation-specialist-msh-nigeria-adamawa-42122
 
-Monitoring and Evaluation Associate - Humanitaire Jobs
-[rules 8] location unspecified; title: monitoring and evaluation, evaluation associate
-https://www.humanitairejobs.org/en/job/pnud-38371-monitoring-and-evaluation-associate/
+Database Monitoring and Evaluation Specialist - ChangemakerHQ
+[rules 8] location unspecified; title: monitoring and evaluation, evaluation specialist
+https://changemakerhq.org/jobs/database-monitoring-and-evaluation-specialist-msh-nigeria-abuja-42120
 
-Public Sector Partnerships - Australia - Elevenlabs (Australia)
-[rules 5] remote
-https://jobicy.com/jobs/165225-public-sector-partnerships-australia-2
+2026 교육정책세미나 (2026 Education Policy Seminar) 개최 주관기간 한국교육개발원 장소 신라호텔 서울 2026년 12월 09일 - National Knowledge Information System (South Korea)
+[rules 6] location: korea; title: education policy
+https://www.nkis.re.kr/commonBoard_view.do?bbs_id=BBSMSTR_000000000154&ntt_id=17312&menuNo=202000&cate_code=E
 
-Social Policy National Consultant - Cash Plus scale up Coordination, Erbil, Iraq, 10 months, Remote with travel - UNjobs
-[rules 5] location unspecified; title: social policy
-https://unjobs.org/vacancies/1796144453124
+Technical Advisor, Monitoring, Evaluation and Learning, Washington - UNjobs
+[rules 5] location unspecified; title: monitoring, evaluation and learning
+https://unjobs.org/vacancies/1796187704837
 
-Consultant For The Development of Digital Inclusion Policy in Yemen - UNjobs
-[rules 5] location unspecified; title: digital inclusion
-https://unjobs.org/vacancies/1796148052690
+PAHO Consultant - Graphic Design, Visual Communication and Editorial Layout, Off Site - UNjobs
+[rules 5] location unspecified; title: visual communication
+https://unjobs.org/vacancies/1796187708030
 
-Adjunct Faculty – Research & Program Evaluation - EvaluationJobs
-[rules 5] location unspecified; title: program evaluation
-https://evaluationjobs.org/jobs/adjunct-faculty-research-program-evaluation-6/
+Project Assistant (M&E) (2 positions) - Multiple DS, Sudan Unknown - StandbyRoster
+[rules 5] location unspecified; title: M&E
+https://standbyroster.org/job/94450
 
-Applied Research Engineer – Multimodal Agent Post-Training & Evaluation - EvaluationJobs
-[rules 5] location unspecified; title: applied research
-https://evaluationjobs.org/jobs/applied-research-engineer-multimodal-agent-post-training-evaluation/
+Project Assistant (M&E) (2 positions) - Multiple DS - ChangemakerHQ
+[rules 5] location unspecified; title: M&E
+https://changemakerhq.org/jobs/project-assistant-m-e-2-positions-multiple-ds-iom-sudan-the-41974
 
-NATIONAL POST: Programme Analyst, Gender and Social Policy (NOB), Astana, Kazakhstan - UNFPA
-[rules 5] location unspecified; title: social policy
-https://www.unfpa.org/jobs/national-post-programme-analyst-gender-and-social-policy-nob-astana-kazakhstan
+CCAC Monitoring, Evaluations and Learning (MEL) Technical Consultant - ChangemakerHQ
+[rules 5] location unspecified; title: MEL
+https://changemakerhq.org/jobs/ccac-monitoring-evaluations-and-learning-mel-technical-consultant-unep-paris-41944
 
-Data Analyst, Network Analytics - Quest Analytics (USA)
+Fraud Analyst - Pleo (Denmark,  Germany,  Portugal,  Spain,  Sweden,  UK)
+[rules 4] location: uk; title: analyst
+https://jobicy.com/jobs/165421-fraud-analyst-2
+
+Customer Data Analyst - Fieldguide (USA)
 [rules 4] remote; title: analyst
-https://jobicy.com/jobs/165157-data-analyst-network-analytics
+https://jobicy.com/jobs/165514-customer-data-analyst
 
-Clinical Research Associate II - Precision Medicine Group (Spain)
-[rules 4] location: spain; title: research, associate
-https://jobicy.com/jobs/165154-clinical-research-associate-ii-3
+Legal Fellow (Summer 2027)  - Wikimedia Foundation (Remote)
+[rules 4] remote; title: fellow
+https://job-boards.greenhouse.io/wikimedia/jobs/8430554
 
-Associate Medical Writer, Market Access - Precision Medicine Group (USA)
-[rules 4] remote; title: associate
-https://jobicy.com/jobs/165143-associate-medical-writer-market-access
+Associate Research Fellow/ Research Fellow I, Washington International Food Policy Research Institute (IFPRI) Washington, United States - StandbyRoster
+[rules 4] location unspecified; title: policy research
+https://standbyroster.org/job/94035
 
-Learn about Learn AI safety pathways - 80,000 Hours board
-[rules 4] location unspecified; title: AI safety
-https://jobs.80000hours.org/organisations
+Oficial M&E (Monitoreo y Evaluación) - ChangemakerHQ
+[rules 4] location unspecified; title: M&E
+https://changemakerhq.org/jobs/oficial-m-e-monitoreo-y-evaluacion-hi-bogota-42051
 
-Research Communications Manager AddressHate Remote United States Full Time USD $100,000 - $130,000 / year Posted 1 day ago - Idealist
-[rules 4] location unspecified; title: research communications
-https://www.idealist.org/en/nonprofit-job/05443de467784107b9e53d29d60c7fa2-research-communications-manager-addresshate-new-york
+Zambia MEL Officer [Fixed-Term] - ChangemakerHQ
+[rules 4] location unspecified; title: MEL
+https://changemakerhq.org/jobs/zambia-mel-officer-fixed-term-oaf-41839
 
-Policy Analyst, NPSA-9, DS - Kyiv, National Position - ImpactRoles
-[rules 4] location unspecified; title: policy analyst
-https://impactroles.org/jobs/policy-analyst-npsa-9-ds-kyiv-national-position-at-undp-38381
+Staff GTM Process Analyst - LastPass (USA)
+[rules 3] remote; title: analyst
+https://jobicy.com/jobs/165452-staff-gtm-process-analyst-2
 
-Policy Analyst, NPSA-9, DS - Kyiv, National Position - UNjobs
-[rules 4] location unspecified; title: policy analyst
-https://unjobs.org/vacancies/1796148041752
+Compliance Analyst II, Fair Lending - Affirm (Anywhere in the World)
+[rules 3] remote; title: analyst
+https://weworkremotely.com/remote-jobs/affirm-compliance-analyst-ii-fair-lending
 
-Evaluation Specialist - EvaluationJobs
-[rules 4] location unspecified; title: evaluation specialist
-https://evaluationjobs.org/jobs/evaluation-specialist-3/
+Partner Strategy Analyst - Zscaler (Anywhere in the World)
+[rules 3] remote; title: analyst
+https://weworkremotely.com/remote-jobs/zscaler-partner-strategy-analyst
 
-Market Research and Evaluation Project Manager - EvaluationJobs
-[rules 4] location unspecified; title: research and evaluation
-https://evaluationjobs.org/jobs/market-research-and-evaluation-project-manager-6/
-
-Research & Evaluation Fellow - EvaluationJobs
-[rules 4] location unspecified; title: research & evaluation
-https://evaluationjobs.org/jobs/research-evaluation-fellow/
-
-Policy Analyst, NPSA-9, DS - Kyiv, National Position - Humanitaire Jobs
-[rules 4] location unspecified; title: policy analyst
-https://www.humanitairejobs.org/en/job/pnud-38381-policy-analyst-npsa-9-ds-kyiv-national-position/
-
-Manager, Program Monitoring - Humanitaire Jobs
-[rules 4] location unspecified; title: program monitoring
-https://www.humanitairejobs.org/en/job/devnet-308927-manager-program-monitoring/
-
-District MERL (Monitoring, Evaluation, Research and Learning) Officer - ChangemakerHQ
-[rules 4] location unspecified; title: research and learning
-https://changemakerhq.org/jobs/district-merl-monitoring-evaluation-research-and-learning-officer-pact-41435
-
-Privacy Policy - Jobs.ac.uk
-[rules 4] location unspecified; title: privacy policy
-https://www.jobs.ac.uk/legal/privacy-policy/
-
-Associate Research Scientist, Real World Evidence - Precision Medicine Group (USA)
-[rules 3] remote; title: research, associate
-https://jobicy.com/jobs/165149-associate-research-scientist-real-world-evidence-2
-
-Associate Project Manager, Market Access Marketing - Precision Medicine Group (USA)
-[rules 3] remote; title: associate
-https://jobicy.com/jobs/165146-associate-project-manager-market-access-marketing
-
-Product Management Intern - Sezzle (Anywhere in the World)
+Product Operations Intern, Rewards - Sezzle (Anywhere in the World)
 [rules 3] remote; title: intern
-https://weworkremotely.com/remote-jobs/sezzle-product-management-intern-1
+https://weworkremotely.com/remote-jobs/sezzle-product-operations-intern-rewards
 
-Product Data Intern - Sezzle (Anywhere in the World)
+Product Manager Intern, ShopX(Rewards) - Sezzle (Anywhere in the World)
 [rules 3] remote; title: intern
-https://weworkremotely.com/remote-jobs/sezzle-product-data-intern
+https://weworkremotely.com/remote-jobs/sezzle-product-manager-intern-shopx-rewards-1
 
-Analyst Relations Lead, Enterprise Marketing San Francisco, CA | New York City, NY Apply - Anthropic (United States; United Kingdom; Canada)
-[rules 3] location: united kingdom; title: analyst
-https://job-boards.greenhouse.io/anthropic/jobs/5497045008
+EHS Lead, Hardware Research Labs San Francisco, CA Apply - Anthropic (United States; United Kingdom; Canada)
+[rules 3] location: united kingdom; title: research
+https://job-boards.greenhouse.io/anthropic/jobs/5497865008
 
-Video Journalist and Producer, Squiz Media Australia Journalism Full Time Paid Online Posted 01/12/2026 Closing date 08/12/2026 - Telum Media (Asia-Pacific)
-[rules 3] location: asia-pacific; title: journalist, producer
-https://www.telummedia.com/jobs/view/australia-video-journalist-and-producer-squiz-media/e5l366w7lk
+Research Associate (Advanced Technology R&D Center, Information Technology R&D Center, and Integrated Design Research Center) - JREC-IN (Japan)
+[rules 3] location: japan; title: research, associate
+https://jrecin.jst.go.jp/seek/SeekJorDetail?id=D126112055
 
-Researcher or Researcher (II) (BKS26-003), Biogeochemistry Research Center (BGC), Institute for Earth and Material Sciences (EMS) - JREC-IN (Japan)
+Specially Appointed Researcher (Operations Research Laboratory, Graduate School of Information Science and Technology) - JREC-IN (Japan)
 [rules 3] location: japan; title: research, researcher
-https://jrecin.jst.go.jp/seek/SeekJorDetail?id=D126112032
+https://jrecin.jst.go.jp/seek/SeekJorDetail?id=D126111340
 
-Data Analysis Consultant - Humanitaire Jobs
-[rules 2] location unspecified; title: consultant
-https://www.humanitairejobs.org/en/job/un-289124-data-analysis-consultant/
+Seeking a few positions for Research Part-Timer I or II (Research Assistant) (26-2027)（Plant Lipid Research Team） - JREC-IN (Japan)
+[rules 3] location: japan; title: research, assistant
+https://jrecin.jst.go.jp/seek/SeekJorDetail?id=D126120164
+
+Consultant - Research Data Analysis Specialist IOM - International Organization for Migration South Sudan UG Closes 15 Dec 2026 - StandbyRoster
+[rules 2] location unspecified; title: research, consultant
+https://standbyroster.org/job/94096
+
+Consultant - Research Data Analysis Specialist, Juba IOM - International Organization for Migration Juba, South Sudan - StandbyRoster
+[rules 2] location unspecified; title: research, consultant
+https://standbyroster.org/job/93984
+
+Consultant - Research Data Analysis Specialist - ChangemakerHQ
+[rules 2] location unspecified; title: research, consultant
+https://changemakerhq.org/jobs/consultant-research-data-analysis-specialist-iom-juba-41651
+
+Programme & Policy Consultant, CBT, IDM and Data Management WFP - World Food Programme Bangui Regular Consultant Level 2 (CST II) - Impactpool
+[rules 1] location unspecified; title: consultant
+https://www.impactpool.org/jobs/1249968
+
+Digital Impact Associate, G-6, Fixed Term Position, Div of Financial and Adm Mgmt, New York, #00134523 - UNICEF
+[rules 1] location unspecified; title: associate
+https://jobs.unicef.org/jobs/digital-impact-associate-g-6-fixed-term-position-div-of-financial-and-adm-mgmt-new-york-00134523-united-states-new-york
+
+WASH Coordination Consultant (Global Support Hub), EMOPS – GCCS-GWC Rome, Italy, Home-Based Consultancy with travel, 7.5 months, # 597333 - UNICEF
+[rules 1] location unspecified; title: consultant
+https://jobs.unicef.org/jobs/wash-coordination-consultant-global-support-hub-emops-gccs-gwc-rome-italy-home-based-consultancy-with-travel-7-5-months-597333-italy
+
+National MNCH Consultant (office based with possibility of travel for 12 months) - UNICEF
+[rules 1] location unspecified; title: consultant
+https://jobs.unicef.org/jobs/national-mnch-consultant-office-based-with-possibility-of-travel-for-12-months-bangladesh
 
 Sources: 154/205 returned listings
-Problems: The Muse (error), Google DeepMind (error), Mistral AI (error), Tech Policy Press (empty), CDT (error), CIGI (error), Observer Research Foundation (error), Takshashila Institution (error), IT for Change (error), 5Rights Foundation (error), Internet Watch Foundation (error), ECPAT International (error), WeProtect Global Alliance (error), Fairplay (error), Childnet (error), Save the Children India (empty), HAQ Centre for Child Rights (error), CRY India (empty), Aarambh India (error), Cyber Peace Foundation (error), Internet Freedom Foundation (error), Teach For India (error), Pratham (error), Atlas AI Institute (error), RSIS (error), ASEAN Secretariat (empty), KISA (error), EngageMedia (error), Government Technology Agency Bhutan (error), National Commission for Women and Children Bhutan (error), Hong Kong Polytechnic University (empty), Tencent Careers (empty), FORUM-ASIA (error), Centre for Independent Journalism Malaysia (empty), Digital Rights Foundation Pakistan (error), World Vision International (error), NCAER (error), IGES Japan (error), Fairwork (error), eSafety Commissioner Australia (error), NSPCC (empty), Civic Tech Guide Jobs (empty), GIJN Jobs (error), Centre for Policy Research Careers (error), Ashoka Tech+Society Fellowship (error), NFER Careers (error), NFER Research Associates (error), Asian Development Bank Careers (error)
+Problems: The Muse (error), Google DeepMind (error), Mistral AI (error), Tech Policy Press (empty), CDT (error), CIGI (error), Observer Research Foundation (error), Takshashila Institution (error), IT for Change (error), 5Rights Foundation (error), Internet Watch Foundation (error), ECPAT International (error), WeProtect Global Alliance (error), Fairplay (error), Childnet (error), Save the Children India (empty), HAQ Centre for Child Rights (error), CRY India (empty), Aarambh India (error), Cyber Peace Foundation (error), Internet Freedom Foundation (error), Teach For India (error), Pratham (error), Atlas AI Institute (error), RSIS (error), ASEAN Secretariat (empty), KISA (error), EngageMedia (error), Government Technology Agency Bhutan (error), National Commission for Women and Children Bhutan (error), Hong Kong Polytechnic University (empty), Tencent Careers (empty), FORUM-ASIA (error), Centre for Independent Journalism Malaysia (empty), Digital Rights Foundation Pakistan (error), World Vision International (error), NCAER (error), IGES Japan (error), Fairwork (error), eSafety Commissioner Australia (error), NSPCC (empty), Civic Tech Guide Jobs (empty), Humanitaire Jobs M&E (error), GIJN Jobs (error), Ashoka Tech+Society Fellowship (error), NFER Careers (error), NFER Research Associates (error), Asian Development Bank Careers (error)
 Skipped (no key): ReliefWeb, Adzuna India, Jooble

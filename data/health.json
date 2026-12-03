@@ -24,14 +24,14 @@
   "name": "Jobicy",
   "type": "jobicy",
   "status": "ok",
-  "count": 159,
+  "count": 158,
   "error": ""
  },
  {
   "name": "Working Nomads",
   "type": "workingnomads",
   "status": "ok",
-  "count": 36,
+  "count": 38,
   "error": ""
  },
  {
@@ -73,7 +73,7 @@
   "name": "Anthropic",
   "type": "greenhouse",
   "status": "ok",
-  "count": 638,
+  "count": 643,
   "error": ""
  },
  {
@@ -87,35 +87,35 @@
   "name": "Mozilla",
   "type": "greenhouse",
   "status": "ok",
-  "count": 146,
+  "count": 164,
   "error": ""
  },
  {
   "name": "Wikimedia",
   "type": "greenhouse",
   "status": "ok",
-  "count": 13,
+  "count": 15,
   "error": ""
  },
  {
   "name": "OpenAI",
   "type": "ashby",
   "status": "ok",
-  "count": 865,
+  "count": 870,
   "error": ""
  },
  {
   "name": "Cohere",
   "type": "ashby",
   "status": "ok",
-  "count": 119,
+  "count": 118,
   "error": ""
  },
  {
   "name": "Perplexity",
   "type": "ashby",
   "status": "ok",
-  "count": 148,
+  "count": 144,
   "error": ""
  },
  {
@@ -171,14 +171,14 @@
   "name": "Impactpool",
   "type": "page",
   "status": "ok",
-  "count": 49,
+  "count": 48,
   "error": ""
  },
  {
   "name": "Wantedly",
   "type": "page",
   "status": "ok",
-  "count": 24,
+  "count": 26,
   "error": ""
  },
  {
@@ -269,49 +269,49 @@
   "name": "Discord",
   "type": "greenhouse",
   "status": "ok",
-  "count": 28,
+  "count": 31,
   "error": ""
  },
  {
   "name": "Roblox",
   "type": "greenhouse",
   "status": "ok",
-  "count": 260,
+  "count": 262,
   "error": ""
  },
  {
   "name": "Pinterest",
   "type": "greenhouse",
   "status": "ok",
-  "count": 157,
+  "count": 152,
   "error": ""
  },
  {
   "name": "Duolingo",
   "type": "greenhouse",
   "status": "ok",
-  "count": 54,
+  "count": 55,
   "error": ""
  },
  {
   "name": "Khan Academy",
   "type": "greenhouse",
   "status": "ok",
-  "count": 5,
+  "count": 6,
   "error": ""
  },
  {
   "name": "Coursera",
   "type": "greenhouse",
   "status": "ok",
-  "count": 34,
+  "count": 36,
   "error": ""
  },
  {
   "name": "UNICEF",
   "type": "page",
   "status": "ok",
-  "count": 29,
+  "count": 32,
   "error": ""
  },
  {
@@ -493,7 +493,7 @@
   "name": "Institute for AI Policy and Strategy",
   "type": "page",
   "status": "ok",
-  "count": 7,
+  "count": 8,
   "error": ""
  },
  {
@@ -592,7 +592,7 @@
   "type": "page",
   "status": "error",
   "count": 0,
-  "error": "HTTPSConnectionPool(host='ncwc.gov.bt', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='ncwc.gov.bt', port=443) at 0x719c2c190080>, 'Connection to ncw"
+  "error": "HTTPSConnectionPool(host='ncwc.gov.bt', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='ncwc.gov.bt', port=443) at 0x7e7f4c70f080>, 'Connection to ncw"
  },
  {
   "name": "Bhutan Media Foundation",
@@ -633,7 +633,7 @@
   "name": "Royal Civil Service Commission Bhutan",
   "type": "page",
   "status": "ok",
-  "count": 63,
+  "count": 64,
   "error": ""
  },
  {
@@ -899,7 +899,7 @@
   "name": "Anthropic Economics and Policy Fellows",
   "type": "page",
   "status": "ok",
-  "count": 631,
+  "count": 634,
   "error": ""
  },
  {
@@ -990,28 +990,28 @@
   "name": "Idealist Research Jobs",
   "type": "page",
   "status": "ok",
-  "count": 57,
+  "count": 55,
   "error": ""
  },
  {
   "name": "Idealist Research and Social Science Jobs",
   "type": "page",
   "status": "ok",
-  "count": 56,
+  "count": 54,
   "error": ""
  },
  {
   "name": "Remote Impact",
   "type": "page",
   "status": "ok",
-  "count": 122,
+  "count": 121,
   "error": ""
  },
  {
   "name": "ImpactRoles",
   "type": "page",
   "status": "ok",
-  "count": 70,
+  "count": 71,
   "error": ""
  },
  {
@@ -1025,28 +1025,28 @@
   "name": "Fast Forward Jobs",
   "type": "page",
   "status": "ok",
-  "count": 52,
+  "count": 50,
   "error": ""
  },
  {
   "name": "UNjobs Evaluation",
   "type": "page",
   "status": "ok",
-  "count": 48,
+  "count": 50,
   "error": ""
  },
  {
   "name": "UNjobs Monitoring and Evaluation",
   "type": "page",
   "status": "ok",
-  "count": 48,
+  "count": 50,
   "error": ""
  },
  {
   "name": "UNjobs Impact Evaluation",
   "type": "page",
   "status": "ok",
-  "count": 49,
+  "count": 48,
   "error": ""
  },
  {
@@ -1074,21 +1074,21 @@
   "name": "StandbyRoster Research",
   "type": "page",
   "status": "ok",
-  "count": 83,
+  "count": 82,
   "error": ""
  },
  {
   "name": "Humanitaire Jobs M&E",
   "type": "page",
-  "status": "ok",
-  "count": 222,
-  "error": ""
+  "status": "error",
+  "count": 0,
+  "error": "HTTP 403 from https://www.humanitairejobs.org/en/sector/monitoring-evaluation/"
  },
  {
   "name": "ChangemakerHQ M&E and Research",
   "type": "page",
   "status": "ok",
-  "count": 78,
+  "count": 81,
   "error": ""
  },
  {
@@ -1151,7 +1151,7 @@
   "name": "PATH Careers",
   "type": "page",
   "status": "ok",
-  "count": 73,
+  "count": 74,
   "error": ""
  },
  {
@@ -1165,7 +1165,7 @@
   "name": "WRI Careers",
   "type": "page",
   "status": "ok",
-  "count": 86,
+  "count": 88,
   "error": ""
  },
  {
@@ -1200,7 +1200,7 @@
   "name": "Journo Resources Jobs",
   "type": "page",
   "status": "ok",
-  "count": 67,
+  "count": 81,
   "error": ""
  },
  {
@@ -1242,7 +1242,7 @@
   "name": "ICFJ Opportunities",
   "type": "page",
   "status": "ok",
-  "count": 41,
+  "count": 40,
   "error": ""
  },
  {
@@ -1311,9 +1311,9 @@
  {
   "name": "Centre for Policy Research Careers",
   "type": "page",
-  "status": "error",
-  "count": 0,
-  "error": "HTTP 521 from https://cprindia.org/work-with-us/"
+  "status": "ok",
+  "count": 65,
+  "error": ""
  },
  {
   "name": "Ashoka Tech+Society Fellowship",
@@ -1424,7 +1424,7 @@
   "name": "JREC-IN Research Jobs",
   "type": "page",
   "status": "ok",
-  "count": 104,
+  "count": 106,
   "error": ""
  },
  {
