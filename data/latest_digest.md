@@ -1,124 +1,124 @@
-Job digest 2026-12-04: 30 shown (253 more held for tomorrow)
+Job digest 2026-12-05: 30 shown (251 more held for tomorrow)
 
-Monitoring, Evaluation and Learning (MEL) Framework Development - ChangemakerHQ
-[rules 9] location unspecified; title: monitoring, evaluation and learning, MEL
-https://changemakerhq.org/jobs/monitoring-evaluation-and-learning-mel-framework-development-iom-united-kingdom-42556
+Monitoring and Evaluation (M&E) Assistant - ChangemakerHQ
+[rules 9] location unspecified; title: monitoring and evaluation, M&E
+https://changemakerhq.org/jobs/monitoring-and-evaluation-m-e-assistant-winrock-makassar-42931
 
-Quantitative Intelligence Analyst, Child Safety - OpenAI (San Francisco)
-[rules 5] remote; title: analyst
-https://jobs.ashbyhq.com/openai/d624c7f1-5ad7-4e3b-941e-f9a4f81fb695
+NATIONAL POST: Monitoring and Evaluation (M&E) Associate, Yangon, Myanmar, G7, FTA - ChangemakerHQ
+[rules 9] location unspecified; title: monitoring and evaluation, M&E
+https://changemakerhq.org/jobs/national-post-monitoring-and-evaluation-m-e-associate-yangon-myanmar-g7-fta-42754
 
-Public Finance Management Consultant (international), Social Policy, Juba, South Sudan 12 months, remote+travel 597359 - UNICEF
-[rules 5] location unspecified; title: social policy
-https://jobs.unicef.org/jobs/public-finance-management-consultant-international-social-policy-juba-south-sudan-12-months-remote-travel-597359-south-sudan
+Regional Monitoring and Evaluation (M&E) Advisor - ChangemakerHQ
+[rules 9] location unspecified; title: monitoring and evaluation, M&E
+https://changemakerhq.org/jobs/regional-monitoring-and-evaluation-m-e-advisor-msh-ethiopia-addis-ababa-42855
 
-Monitoring, Evaluation and learning Manager (REAP), Kaduna, Nigeria - UNjobs
-[rules 5] location unspecified; title: monitoring, evaluation and learning
-https://unjobs.org/vacancies/1796131213183
+Impact Evaluation Specialist, Rome, Italy - UNjobs
+[rules 8] location unspecified; title: impact evaluation, evaluation specialist
+https://unjobs.org/vacancies/1796403651837
 
-Technical Advisor, Monitoring, Evaluation and Learning - ChangemakerHQ
-[rules 5] location unspecified; title: monitoring, evaluation and learning
-https://changemakerhq.org/jobs/technical-advisor-monitoring-evaluation-and-learning-fhi-360-washington-42275
+Impact Evaluation Specialist (P-3), FT, #00139129, Evaluation Office - Rome, Italy UNICEF - United Nations Children's Fund Rome, Italy P-3 - StandbyRoster
+[rules 8] location unspecified; title: impact evaluation, evaluation specialist
+https://standbyroster.org/job/95329
 
-Program Assistant Monitoring and Evaluation (Ondo and Ekiti States) - ChangemakerHQ
-[rules 5] location unspecified; title: monitoring and evaluation
-https://changemakerhq.org/jobs/program-assistant-monitoring-and-evaluation-ondo-and-ekiti-states-jhpiego-ado-42362
+Monitoring and Evaluation Officer - CORE Group Partners Project (CGPP) - Papua - ChangemakerHQ
+[rules 8] location unspecified; title: monitoring and evaluation, evaluation officer
+https://changemakerhq.org/jobs/monitoring-and-evaluation-officer-core-group-partners-project-cgpp-papua-wvi-42749
 
-Navan Pro Travel Consultant - TripActions (Portugal)
-[rules 4] location: portugal; title: consultant
-https://jobicy.com/jobs/166676-navan-pro-travel-consultant
+AI Policy Manager - Mozilla (Remote US)
+[rules 7] remote; title: AI policy
+https://job-boards.greenhouse.io/mozilla/jobs/8356685
 
-Managed Services Consultant - Salsify (Portugal)
-[rules 4] location: portugal; title: consultant
-https://jobicy.com/jobs/166432-managed-services-consultant
+Standards Program Coordinator - Youth AI Safety Institute - Common Sense Media
+[rules 5] location unspecified; title: AI safety
+https://www.paycomonline.net/v4/ats/web.php/portal/4AA7E7402507528EEEA6308617BB1F08/jobs/173719
 
-Implementation Consultant - Salsify (Portugal)
-[rules 4] location: portugal; title: consultant
-https://jobicy.com/jobs/166428-implementation-consultant-5
-
-KYB Analyst - 1 year contractor - Binance (Australia,  Hong Kong,  Singapore,  UAE,  UK)
-[rules 4] location: singapore; title: analyst
-https://jobicy.com/jobs/158541-kyb-analyst-1-year-contractor
-
-Project Lion - Lead Prompt Engineer - United States (Remote, Part-Time) - Welo Global (USA)
-[rules 4] remote
-https://jobicy.com/jobs/152182-project-lion-lead-prompt-engineer-united-states-remote-part-time
-
-Associate Risk Operations Analyst - Tebra (Anywhere in the World)
-[rules 4] remote; title: analyst, associate
-https://weworkremotely.com/remote-jobs/tebra-associate-risk-operations-analyst
-
-Risk Discovery Analyst, Agentic Risks - OpenAI (San Francisco)
+People Technology Analyst | United Kingdom | Remote - Grafana Labs (Anywhere in the World)
 [rules 4] remote; title: analyst
-https://jobs.ashbyhq.com/openai/1c0ae0f8-2d2f-4a1d-8934-2925601e5015
+https://weworkremotely.com/remote-jobs/grafana-labs-people-technology-analyst-united-kingdom-remote?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs
 
-Monitoring & Evaluation Specialist CDB - Caribbean Development Bank Barbados 20 Closes 31 Dec 2026 - StandbyRoster
+People Technology Analyst | Spain | Remote - Grafana Labs (Anywhere in the World)
+[rules 4] remote; title: analyst
+https://weworkremotely.com/remote-jobs/grafana-labs-people-technology-analyst-spain-remote?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs
+
+Standards Program Manager - Youth AI Safety Institute - Common Sense Media
+[rules 4] location unspecified; title: AI safety
+https://www.paycomonline.net/v4/ats/web.php/portal/4AA7E7402507528EEEA6308617BB1F08/jobs/173727
+
+Child Protection Officer (Information Systems and Public Budget), Mexico City - UNjobs
+[rules 4] location unspecified; title: child protection
+https://unjobs.org/vacancies/1796446917230
+
+MEL Coordinator, Harare - UNjobs
+[rules 4] location unspecified; title: MEL
+https://unjobs.org/vacancies/1796446909871
+
+Evaluation Specialist, Rome, Italy - UNjobs
 [rules 4] location unspecified; title: evaluation specialist
-https://standbyroster.org/job/94986
+https://unjobs.org/vacancies/1796403650300
 
-Evaluation Assistant - ChangemakerHQ
-[rules 4] location unspecified; title: evaluation assistant
-https://changemakerhq.org/jobs/evaluation-assistant-adb-42391
+Evaluation Specialist (P-4), TA, #00139096, Evaluation Office, O/P Rome, Italy UNICEF - United Nations Children's Fund Rome, Italy P-4 - StandbyRoster
+[rules 4] location unspecified; title: evaluation specialist
+https://standbyroster.org/job/95331
 
-Multimedia Journalist, Sport Betting Community Ltd - Journo Resources
-[rules 4] location unspecified; title: multimedia journalist
-https://uk.indeed.com/viewjob?jk=9af20136bb9cfa1b&tk=1k8p587m3h327800&from=serp&vjs=3
-
-Editorial & Media Officer, AI Policy - CeSIA
-[rules 4] location unspecified; title: AI policy
-https://cesia.org/en/careers/editorial-media-officer-ai-policy/
-
-Marketing Insights Analyst, Growth Marketing - Coinbase (US Only)
-[rules 3] remote; title: analyst
-https://remoteOK.com/remote-jobs/remote-marketing-insights-analyst-growth-marketing-coinbase-1138466
-
-Associate Society Marketing Manager - Penumbra (US Only)
-[rules 3] remote; title: associate
-https://remoteOK.com/remote-jobs/remote-associate-society-marketing-manager-penumbra-1138449
-
-Success Operations Analyst II - Thumbtack (Canada)
-[rules 3] remote; title: analyst
-https://jobicy.com/jobs/166443-success-operations-analyst-ii
-
-ML Researcher - Nex (Hong Kong)
+Device Fingerprint - Researcher - Sardine (US Only)
 [rules 3] remote; title: researcher
-https://jobicy.com/jobs/166425-ml-researcher
+https://remoteOK.com/remote-jobs/remote-device-fingerprint-researcher-sardine-1138560
 
-QA Analyst, Keeper App (Backend & Platform) - Keeper Security (Anywhere in the World)
-[rules 3] remote; title: analyst
-https://weworkremotely.com/remote-jobs/keeper-security-qa-analyst-keeper-app-backend-platform
+Master Class - Business Consultant - Life Sciences Consulting - Veeva Systems (US Only)
+[rules 3] remote; title: consultant
+https://remoteOK.com/remote-jobs/remote-master-class-business-consultant-life-sciences-consulting-veeva-systems-1138534
 
-QA Analyst, Console - Keeper Security (Anywhere in the World)
-[rules 3] remote; title: analyst
-https://weworkremotely.com/remote-jobs/keeper-security-qa-analyst-console
-
-Quantitative Intelligence Analyst, Agentic Risks - OpenAI (San Francisco)
-[rules 3] remote; title: analyst
-https://jobs.ashbyhq.com/openai/77cb72c4-04ad-448e-bc1f-836c314f13e8
-
-Quantitative Intelligence Analyst, Violent Activities - OpenAI (San Francisco)
-[rules 3] remote; title: analyst
-https://jobs.ashbyhq.com/openai/c4052d28-33e9-48d1-88f7-cb9c545b6f7a
-
-Research Engineer / Research Scientist, Life Sciences - OpenAI (San Francisco)
+Customer Research Advisor - dscout (USA)
 [rules 3] remote; title: research
-https://jobs.ashbyhq.com/openai/445b8437-ce19-4344-8cd8-fafab39dda80
+https://jobicy.com/jobs/158869-customer-research-advisor
 
-Safeguards Enforcement Analyst, CBRNE Evaluations Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC Apply - Anthropic (United States; United Kingdom; Canada)
+Financial Analyst - Canonical (LATAM,  Canada,  USA)
+[rules 3] remote; title: analyst
+https://jobicy.com/jobs/158999-financial-analyst-5
+
+Research Engineer/Research Scientist, Computer Use San Francisco, CA | New York City, NY | Seattle, WA Apply - Anthropic (United States; United Kingdom; Canada)
+[rules 3] location: united kingdom; title: research
+https://job-boards.greenhouse.io/anthropic/jobs/5285246008
+
+Safeguards Enforcement Analyst, Child Safety Evaluations Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC Apply - Anthropic (United States; United Kingdom; Canada)
 [rules 3] location: united kingdom; title: analyst
-https://job-boards.greenhouse.io/anthropic/jobs/5498583008
+https://job-boards.greenhouse.io/anthropic/jobs/5498587008
 
-Programme Associate, G-6, FT, #00139393, Tunis, Tunisia - MENAR - UNICEF
-[rules 1] location unspecified; title: associate, programme associate
-https://jobs.unicef.org/jobs/programme-associate-g-6-ft-00139393-tunis-tunisia-menar-tunisia
+Safeguards Enforcement Analyst, Elections Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC Apply - Anthropic (United States; United Kingdom; Canada)
+[rules 3] location: united kingdom; title: analyst
+https://job-boards.greenhouse.io/anthropic/jobs/5503213008
 
-Intern, Pivot Fellowship Program Simons Foundation On-site New York, NY Full Time Posted 7 hours ago - Idealist
-[rules 1] location unspecified; title: fellowship, intern
-https://www.idealist.org/en/nonprofit-job/1a969fca028847689078cb8ae6d35083-intern-pivot-fellowship-program-simons-foundation-new-york
+Biomanufacturing Researcher / Microbial Strain Engineer - JREC-IN (Japan)
+[rules 3] location: japan; title: researcher
+https://jrecin.jst.go.jp/seek/SeekJorDetail?id=D126111988
 
-Science Engagement Intern Simons Foundation On-site New York, NY Full Time Posted 7 hours ago - Idealist
-[rules 1] location unspecified; title: intern
-https://www.idealist.org/en/nonprofit-job/4f81ba82d2c24ab097610954b8575959-science-engagement-intern-simons-foundation-new-york
+National Consultant to support modelling inclusive schools and implementing capacity building activities, remote, 13 months - UNICEF
+[rules 1] location unspecified; title: consultant
+https://jobs.unicef.org/jobs/national-consultant-to-support-modelling-inclusive-schools-and-implementing-capacity-building-activities-remote-13-months-uzbekistan-f638a427-5479-4e38-a570-2f76da9d8c53
+
+Programme Assistant (G-4), Fixed Term Appointment, #00133775, Iquitos – Peru - UNICEF
+[rules 1] location unspecified; title: assistant, programme assistant
+https://jobs.unicef.org/jobs/programme-assistant-g-4-fixed-term-appointment-00133775-iquitos-peru-peru
+
+Environmental Policy Associate The Public Interest Network Hybrid Boston, MA Full Time USD $40,000 / year Posted 11 hours ago - Idealist
+[rules 1] location unspecified; title: associate
+https://www.idealist.org/en/nonprofit-job/2373c0c8d07c47feaacaadfcf5c57690-environmental-policy-associate-the-public-interest-network-boston
+
+Consumer Advocacy Associate U.S. PIRG Hybrid Boston, MA Full Time USD $40,000 - $44,450 / year Posted 11 hours ago - Idealist
+[rules 1] location unspecified; title: associate
+https://www.idealist.org/en/nonprofit-job/74a4bb4b30d741ca8c637c1b1f923910-consumer-advocacy-associate-us-pirg-boston
+
+Consumer Advocacy Associate U.S. PIRG Hybrid Washington, DC Full Time USD $40,000 - $44,450 / year Posted 11 hours ago - Idealist
+[rules 1] location unspecified; title: associate
+https://www.idealist.org/en/nonprofit-job/11b220eaf8694eaf8ab80e8b0d6f1045-consumer-advocacy-associate-us-pirg-washington
+
+A ATTAIN Lab Coordinator, NYC - Staten Island The Research Foundation For SUNY On-site Staten Island, NY Full Time Posted 15 hours ago - Idealist
+[rules 1] location unspecified; title: research
+https://www.idealist.org/en/job/869a2694a70e499aa08f3c6535d33387-attain-lab-coordinator-nyc-staten-island-the-research-foundation-for-suny-staten-island
+
+Consultant ILO Group Remote Anywhere Full Time USD $65,000 - $85,000 / year Posted 1 day ago - Idealist
+[rules 1] location unspecified; title: consultant
+https://www.idealist.org/en/consultant-job/a9d359d911c74878bc3a682563a03d23-consultant-ilo-group-matthews
 
 Sources: 154/205 returned listings
 Problems: The Muse (error), Google DeepMind (error), Mistral AI (error), Tech Policy Press (empty), CDT (error), CIGI (error), Observer Research Foundation (error), Takshashila Institution (error), IT for Change (error), 5Rights Foundation (error), Internet Watch Foundation (error), ECPAT International (error), WeProtect Global Alliance (error), Fairplay (error), Childnet (error), Save the Children India (empty), HAQ Centre for Child Rights (error), CRY India (empty), Aarambh India (error), Cyber Peace Foundation (error), Internet Freedom Foundation (error), Teach For India (error), Pratham (error), Atlas AI Institute (error), RSIS (error), ASEAN Secretariat (empty), KISA (error), EngageMedia (error), Government Technology Agency Bhutan (error), National Commission for Women and Children Bhutan (error), Hong Kong Polytechnic University (empty), Tencent Careers (empty), FORUM-ASIA (error), Centre for Independent Journalism Malaysia (empty), Digital Rights Foundation Pakistan (error), World Vision International (error), NCAER (error), IGES Japan (error), Fairwork (error), eSafety Commissioner Australia (error), NSPCC (empty), Civic Tech Guide Jobs (empty), Humanitaire Jobs M&E (error), GIJN Jobs (error), Ashoka Tech+Society Fellowship (error), NFER Careers (error), NFER Research Associates (error), Asian Development Bank Careers (error)
