@@ -1,125 +1,125 @@
-Job digest 2026-12-05: 30 shown (251 more held for tomorrow)
+Job digest 2026-12-06: 30 shown (223 more held for tomorrow)
 
-Monitoring and Evaluation (M&E) Assistant - ChangemakerHQ
+Monitoring and Evaluation (M&E) Associate, Yangon, Myanmar UNFPA - United Nations Population Fund Yangon, Myanmar - StandbyRoster
 [rules 9] location unspecified; title: monitoring and evaluation, M&E
-https://changemakerhq.org/jobs/monitoring-and-evaluation-m-e-assistant-winrock-makassar-42931
+https://standbyroster.org/job/95732
 
-NATIONAL POST: Monitoring and Evaluation (M&E) Associate, Yangon, Myanmar, G7, FTA - ChangemakerHQ
-[rules 9] location unspecified; title: monitoring and evaluation, M&E
-https://changemakerhq.org/jobs/national-post-monitoring-and-evaluation-m-e-associate-yangon-myanmar-g7-fta-42754
+Planning, Monitoring and Evaluation Specialist, Panama City - UNjobs
+[rules 8] location unspecified; title: monitoring and evaluation, evaluation specialist
+https://unjobs.org/vacancies/1796551300372
 
-Regional Monitoring and Evaluation (M&E) Advisor - ChangemakerHQ
-[rules 9] location unspecified; title: monitoring and evaluation, M&E
-https://changemakerhq.org/jobs/regional-monitoring-and-evaluation-m-e-advisor-msh-ethiopia-addis-ababa-42855
+On-Call Video Editor - Argentina Contractor pool - Udacity (Argentina)
+[rules 4] remote; title: editor
+https://jobicy.com/jobs/154532-on-call-video-editor-argentina-contractor-pool
 
-Impact Evaluation Specialist, Rome, Italy - UNjobs
-[rules 8] location unspecified; title: impact evaluation, evaluation specialist
-https://unjobs.org/vacancies/1796403651837
+Embedded Threat Intelligence Analyst - Sibylline Ltd (UK Only)
+[rules 4] location: uk; title: analyst
+https://weworkremotely.com/remote-jobs/sibylline-ltd-embedded-threat-intelligence-analyst?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs
 
-Impact Evaluation Specialist (P-3), FT, #00139129, Evaluation Office - Rome, Italy UNICEF - United Nations Children's Fund Rome, Italy P-3 - StandbyRoster
-[rules 8] location unspecified; title: impact evaluation, evaluation specialist
-https://standbyroster.org/job/95329
-
-Monitoring and Evaluation Officer - CORE Group Partners Project (CGPP) - Papua - ChangemakerHQ
-[rules 8] location unspecified; title: monitoring and evaluation, evaluation officer
-https://changemakerhq.org/jobs/monitoring-and-evaluation-officer-core-group-partners-project-cgpp-papua-wvi-42749
-
-AI Policy Manager - Mozilla (Remote US)
-[rules 7] remote; title: AI policy
-https://job-boards.greenhouse.io/mozilla/jobs/8356685
-
-Standards Program Coordinator - Youth AI Safety Institute - Common Sense Media
-[rules 5] location unspecified; title: AI safety
-https://www.paycomonline.net/v4/ats/web.php/portal/4AA7E7402507528EEEA6308617BB1F08/jobs/173719
-
-People Technology Analyst | United Kingdom | Remote - Grafana Labs (Anywhere in the World)
-[rules 4] remote; title: analyst
-https://weworkremotely.com/remote-jobs/grafana-labs-people-technology-analyst-united-kingdom-remote?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs
-
-People Technology Analyst | Spain | Remote - Grafana Labs (Anywhere in the World)
-[rules 4] remote; title: analyst
-https://weworkremotely.com/remote-jobs/grafana-labs-people-technology-analyst-spain-remote?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs
-
-Standards Program Manager - Youth AI Safety Institute - Common Sense Media
-[rules 4] location unspecified; title: AI safety
-https://www.paycomonline.net/v4/ats/web.php/portal/4AA7E7402507528EEEA6308617BB1F08/jobs/173727
-
-Child Protection Officer (Information Systems and Public Budget), Mexico City - UNjobs
+Child Protection in Emergency Coordinator, Nairobi - UNjobs
 [rules 4] location unspecified; title: child protection
-https://unjobs.org/vacancies/1796446917230
+https://unjobs.org/vacancies/1796533277928
 
-MEL Coordinator, Harare - UNjobs
-[rules 4] location unspecified; title: MEL
-https://unjobs.org/vacancies/1796446909871
+Evaluation Assistant, Manila - UNjobs
+[rules 4] location unspecified; title: evaluation assistant
+https://unjobs.org/vacancies/1796520542743
 
-Evaluation Specialist, Rome, Italy - UNjobs
-[rules 4] location unspecified; title: evaluation specialist
-https://unjobs.org/vacancies/1796403650300
+Child Protection Officer - Case Management, Nairobi - UNjobs
+[rules 4] location unspecified; title: child protection
+https://unjobs.org/vacancies/1796551299169
 
-Evaluation Specialist (P-4), TA, #00139096, Evaluation Office, O/P Rome, Italy UNICEF - United Nations Children's Fund Rome, Italy P-4 - StandbyRoster
-[rules 4] location unspecified; title: evaluation specialist
-https://standbyroster.org/job/95331
+Associate Affiliate / Live Creator Manager (12-month contract) - Nex (USA)
+[rules 3] remote; title: associate
+https://jobicy.com/jobs/167563-associate-affiliate-live-creator-manager-12-month-contract
 
-Device Fingerprint - Researcher - Sardine (US Only)
-[rules 3] remote; title: researcher
-https://remoteOK.com/remote-jobs/remote-device-fingerprint-researcher-sardine-1138560
+2027-2028 Bill Emerson National Hunger Fellowship Congressional Hunger Center Hybrid Washington, DC Contract/Freelance Posted 2 days ago - Idealist
+[rules 1] location unspecified; title: fellowship
+https://www.idealist.org/en/nonprofit-job/4f38a5a984d34028b1f5865b2f9f84ce-2027-2028-bill-emerson-national-hunger-fellowship-congressional-hunger-center-washington
 
-Master Class - Business Consultant - Life Sciences Consulting - Veeva Systems (US Only)
-[rules 3] remote; title: consultant
-https://remoteOK.com/remote-jobs/remote-master-class-business-consultant-life-sciences-consulting-veeva-systems-1138534
+RFA Summer Legal Intern Governors Action Alliance Remote United States Contract/Freelance USD $25 / hour Posted 4 days ago - Idealist
+[rules 1] location unspecified; title: intern
+https://www.idealist.org/en/nonprofit-job/41e188e771da4903b9bdfc8884c0b3e2-rfa-summer-legal-intern-governors-action-alliance-washington
 
-Customer Research Advisor - dscout (USA)
-[rules 3] remote; title: research
-https://jobicy.com/jobs/158869-customer-research-advisor
+Program Officer The Burke Foundation Hybrid Princeton, NJ Full Time USD $120,000 - $130,000 / year Posted 4 days ago - Idealist
+[rules 1] location unspecified; title: program officer
+https://www.idealist.org/en/nonprofit-job/dac7ba676696487ba8a55adb04485fee-program-officer-the-burke-foundation-princeton
 
-Financial Analyst - Canonical (LATAM,  Canada,  USA)
-[rules 3] remote; title: analyst
-https://jobicy.com/jobs/158999-financial-analyst-5
+Land Preservation Grants Assistant American Battlefield Trust Hybrid Washington, DC Full Time USD $46,000 - $52,000 / year Posted 4 days ago - Idealist
+[rules 1] location unspecified; title: assistant
+https://www.idealist.org/en/nonprofit-job/86061c1d63c14ca5bf6f8ec0af0f3f77-land-preservation-grants-assistant-american-battlefield-trust-washington
 
-Research Engineer/Research Scientist, Computer Use San Francisco, CA | New York City, NY | Seattle, WA Apply - Anthropic (United States; United Kingdom; Canada)
-[rules 3] location: united kingdom; title: research
-https://job-boards.greenhouse.io/anthropic/jobs/5285246008
-
-Safeguards Enforcement Analyst, Child Safety Evaluations Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC Apply - Anthropic (United States; United Kingdom; Canada)
-[rules 3] location: united kingdom; title: analyst
-https://job-boards.greenhouse.io/anthropic/jobs/5498587008
-
-Safeguards Enforcement Analyst, Elections Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC Apply - Anthropic (United States; United Kingdom; Canada)
-[rules 3] location: united kingdom; title: analyst
-https://job-boards.greenhouse.io/anthropic/jobs/5503213008
-
-Biomanufacturing Researcher / Microbial Strain Engineer - JREC-IN (Japan)
-[rules 3] location: japan; title: researcher
-https://jrecin.jst.go.jp/seek/SeekJorDetail?id=D126111988
-
-National Consultant to support modelling inclusive schools and implementing capacity building activities, remote, 13 months - UNICEF
-[rules 1] location unspecified; title: consultant
-https://jobs.unicef.org/jobs/national-consultant-to-support-modelling-inclusive-schools-and-implementing-capacity-building-activities-remote-13-months-uzbekistan-f638a427-5479-4e38-a570-2f76da9d8c53
-
-Programme Assistant (G-4), Fixed Term Appointment, #00133775, Iquitos – Peru - UNICEF
-[rules 1] location unspecified; title: assistant, programme assistant
-https://jobs.unicef.org/jobs/programme-assistant-g-4-fixed-term-appointment-00133775-iquitos-peru-peru
-
-Environmental Policy Associate The Public Interest Network Hybrid Boston, MA Full Time USD $40,000 / year Posted 11 hours ago - Idealist
-[rules 1] location unspecified; title: associate
-https://www.idealist.org/en/nonprofit-job/2373c0c8d07c47feaacaadfcf5c57690-environmental-policy-associate-the-public-interest-network-boston
-
-Consumer Advocacy Associate U.S. PIRG Hybrid Boston, MA Full Time USD $40,000 - $44,450 / year Posted 11 hours ago - Idealist
-[rules 1] location unspecified; title: associate
-https://www.idealist.org/en/nonprofit-job/74a4bb4b30d741ca8c637c1b1f923910-consumer-advocacy-associate-us-pirg-boston
-
-Consumer Advocacy Associate U.S. PIRG Hybrid Washington, DC Full Time USD $40,000 - $44,450 / year Posted 11 hours ago - Idealist
-[rules 1] location unspecified; title: associate
-https://www.idealist.org/en/nonprofit-job/11b220eaf8694eaf8ab80e8b0d6f1045-consumer-advocacy-associate-us-pirg-washington
-
-A ATTAIN Lab Coordinator, NYC - Staten Island The Research Foundation For SUNY On-site Staten Island, NY Full Time Posted 15 hours ago - Idealist
+Post-Award Grants Specialist Portland VA Research Foundation Hybrid Portland, OR Full Time USD $70,000 - $76,000 / year Posted 5 days ago - Idealist
 [rules 1] location unspecified; title: research
-https://www.idealist.org/en/job/869a2694a70e499aa08f3c6535d33387-attain-lab-coordinator-nyc-staten-island-the-research-foundation-for-suny-staten-island
+https://www.idealist.org/en/nonprofit-job/3b5cc160927e4c61a727e70a1cde5821-post-award-grants-specialist-portland-va-research-foundation-portland
 
-Consultant ILO Group Remote Anywhere Full Time USD $65,000 - $85,000 / year Posted 1 day ago - Idealist
+Assistant Preconstruction Project Manager, Energy Storage (Remote) - Remote Impact
+[rules 1] location unspecified; title: assistant
+https://remoteimpact.org/jobs/assistant-preconstruction-project-manager-energy-storage-remote-solv-energy-1/
+
+Cybersecurity Intern - Remote Impact
+[rules 1] location unspecified; title: intern
+https://remoteimpact.org/jobs/cybersecurity-intern-electric-power-engineers/
+
+Central - Policy Associate - DMEE - Remote Impact
+[rules 1] location unspecified; title: associate
+https://remoteimpact.org/jobs/central-policy-associate-dmee-advanced-energy-economy/
+
+Consultant Type A: WASH Field Engineer - ImpactRoles
 [rules 1] location unspecified; title: consultant
-https://www.idealist.org/en/consultant-job/a9d359d911c74878bc3a682563a03d23-consultant-ilo-group-matthews
+https://impactroles.org/jobs/consultant-type-a-wash-field-engineer-at-iom-24455
 
-Sources: 154/205 returned listings
-Problems: The Muse (error), Google DeepMind (error), Mistral AI (error), Tech Policy Press (empty), CDT (error), CIGI (error), Observer Research Foundation (error), Takshashila Institution (error), IT for Change (error), 5Rights Foundation (error), Internet Watch Foundation (error), ECPAT International (error), WeProtect Global Alliance (error), Fairplay (error), Childnet (error), Save the Children India (empty), HAQ Centre for Child Rights (error), CRY India (empty), Aarambh India (error), Cyber Peace Foundation (error), Internet Freedom Foundation (error), Teach For India (error), Pratham (error), Atlas AI Institute (error), RSIS (error), ASEAN Secretariat (empty), KISA (error), EngageMedia (error), Government Technology Agency Bhutan (error), National Commission for Women and Children Bhutan (error), Hong Kong Polytechnic University (empty), Tencent Careers (empty), FORUM-ASIA (error), Centre for Independent Journalism Malaysia (empty), Digital Rights Foundation Pakistan (error), World Vision International (error), NCAER (error), IGES Japan (error), Fairwork (error), eSafety Commissioner Australia (error), NSPCC (empty), Civic Tech Guide Jobs (empty), Humanitaire Jobs M&E (error), GIJN Jobs (error), Ashoka Tech+Society Fellowship (error), NFER Careers (error), NFER Research Associates (error), Asian Development Bank Careers (error)
+UNOPS Comunity-Based Protection Assistant - ImpactRoles
+[rules 1] location unspecified; title: assistant
+https://impactroles.org/jobs/unops-comunity-based-protection-assistant-at-unhcr-jr2670136
+
+Associate Programme Officer - ImpactRoles
+[rules 1] location unspecified; title: associate, programme officer
+https://impactroles.org/jobs/associate-programme-officer-at-unhcr-jr2669699
+
+Program Manager (Grids & Data Research) - Fast Forward
+[rules 1] location unspecified; title: research
+https://jobs.ffwd.org/companies/datadotorg/jobs/102070864-program-manager-grids-data-research#content
+
+Associate, AI Innovation - Fast Forward
+[rules 1] location unspecified; title: associate
+https://jobs.ffwd.org/companies/datadotorg/jobs/102070837-associate-ai-innovation#content
+
+Mechanical Associate (Automotive) - Fast Forward
+[rules 1] location unspecified; title: associate
+https://jobs.ffwd.org/companies/giga/jobs/102028376-mechanical-associate-automotive#content
+
+Doctoral fellowship in History and Theory of Architecture - Fast Forward
+[rules 1] location unspecified; title: fellowship
+https://jobs.ffwd.org/companies/immigration-policy-lab/jobs/102004290-doctoral-fellowship-in-history-and-theory-of-architecture#content
+
+Executive Intern - Fast Forward
+[rules 1] location unspecified; title: intern
+https://jobs.ffwd.org/companies/virufy/jobs/101994105-executive-intern#content
+
+Audit, Compliance and Monitoring Officer, Kabul - UNjobs
+[rules 1] location unspecified; title: monitoring
+https://unjobs.org/vacancies/1796551306804
+
+Programme Officer, Manila - UNjobs
+[rules 1] location unspecified; title: programme officer
+https://unjobs.org/vacancies/1796551293237
+
+Education Associate, Bangkok - UNjobs
+[rules 1] location unspecified; title: associate
+https://unjobs.org/vacancies/1796551290438
+
+Supply Chain Associate, Cox's Bazar, Bangladesh - UNjobs
+[rules 1] location unspecified; title: associate
+https://unjobs.org/vacancies/1796529639171
+
+Associate Project Officer, Islamabad - UNjobs
+[rules 1] location unspecified; title: associate, project officer
+https://unjobs.org/vacancies/1796520646235
+
+Associate Procurement Officer, Port Moresby - UNjobs
+[rules 1] location unspecified; title: associate
+https://unjobs.org/vacancies/1796520630835
+
+Sources: 153/205 returned listings
+Problems: The Muse (error), Google DeepMind (error), Mistral AI (error), Tech Policy Press (empty), CDT (error), CIGI (error), Observer Research Foundation (error), Takshashila Institution (error), IT for Change (error), 5Rights Foundation (error), Internet Watch Foundation (error), ECPAT International (error), WeProtect Global Alliance (error), Fairplay (error), Childnet (error), Save the Children India (empty), HAQ Centre for Child Rights (error), CRY India (empty), Aarambh India (error), Cyber Peace Foundation (error), Internet Freedom Foundation (error), Teach For India (error), Pratham (error), Atlas AI Institute (error), RSIS (error), ASEAN Secretariat (empty), KISA (error), Daayitwa Nepal (empty), EngageMedia (error), Government Technology Agency Bhutan (error), National Commission for Women and Children Bhutan (error), Hong Kong Polytechnic University (empty), Tencent Careers (empty), FORUM-ASIA (error), Centre for Independent Journalism Malaysia (empty), Digital Rights Foundation Pakistan (error), World Vision International (error), NCAER (error), IGES Japan (error), Fairwork (error), eSafety Commissioner Australia (error), NSPCC (empty), Civic Tech Guide Jobs (empty), Humanitaire Jobs M&E (error), GIJN Jobs (error), Ashoka Tech+Society Fellowship (error), NFER Careers (error), NFER Research Associates (error), Asian Development Bank Careers (error)
 Skipped (no key): ReliefWeb, Adzuna India, Jooble
