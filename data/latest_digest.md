@@ -1,125 +1,125 @@
-Job digest 2026-12-08: 30 shown (220 more held for tomorrow)
+Job digest 2026-12-09: 30 shown (251 more held for tomorrow)
 
-Impact Evaluation Specialist (P-4), FT, #00139102, Evaluation Office, O/P Rome, Italy - UNjobs
-[rules 8] location unspecified; title: impact evaluation, evaluation specialist
-https://unjobs.org/vacancies/1796662842202
+24359 Associate Monitoring and Evaluation Officer (P) - ChangemakerHQ
+[rules 8] location unspecified; title: monitoring and evaluation, evaluation officer
+https://changemakerhq.org/jobs/24359-associate-monitoring-and-evaluation-officer-p-iom-43800
 
-Junior Open Source Intelligence Analyst (Singapore, Remote) - Concentric (Singapore)
-[rules 6] location: singapore; title: analyst, junior
-https://jobicy.com/jobs/168025-junior-open-source-intelligence-analyst-singapore-remote
+Associate Monitoring and Evaluation Officer (P) - ChangemakerHQ
+[rules 8] location unspecified; title: monitoring and evaluation, evaluation officer
+https://changemakerhq.org/jobs/associate-monitoring-and-evaluation-officer-p-iom-nukualofa-43776
 
-M&E Officer (Consultant) - ImpactRoles
+24359 Associate Monitoring and Evaluation Officer (P) - UN Careers Hub
+[rules 8] location unspecified; title: monitoring and evaluation, evaluation officer
+https://uncareershub.org/jobs/international-organization-for-migration-24359-associate-monitoring-and-evaluation-officer-p-4241855
+
+M&E Officer (Consultant) IOM - International Organization for Migration UG - Ungraded Closes 14 Dec 2026 (5d left) - StandbyRoster
 [rules 5] location unspecified; title: M&E
-https://impactroles.org/jobs/m-and-e-officer-consultant-at-iom-24443
+https://standbyroster.org/job/96753
 
-Data Scientist, Equity Research - CFRA Research (Asia)
-[rules 4] location: asia; title: research
-https://remoteOK.com/remote-jobs/remote-data-scientist-equity-research-cfra-research-1138676
+M&E Officer (Consultant), Beirut IOM - International Organization for Migration Beirut, Lebanon - StandbyRoster
+[rules 5] location unspecified; title: M&E
+https://standbyroster.org/job/96544
 
-Mid-Level Open-Source Intelligence (OSINT) Analyst, Dublin EMEA - Concentric (Ireland)
-[rules 4] location: ireland; title: analyst
-https://jobicy.com/jobs/167946-mid-level-open-source-intelligence-osint-analyst-dublin-emea
+M&E Officer (Consultant) - ChangemakerHQ
+[rules 5] location unspecified; title: M&E
+https://changemakerhq.org/jobs/m-e-officer-consultant-iom-beirut-43638
 
-Research Engineer, RL Scaling Science - Anthropic (London, UK)
-[rules 4] location: uk; title: research
-https://job-boards.greenhouse.io/anthropic/jobs/5264619008
+Monitoring and Evaluation Provincial Officer - ChangemakerHQ
+[rules 5] location unspecified; title: monitoring and evaluation
+https://changemakerhq.org/jobs/monitoring-and-evaluation-provincial-officer-jhpiego-luanda-43684
 
-M&E and Reporting Expert, Amman UNDP - United Nations Development Programme Amman, Jordan - StandbyRoster
-[rules 4] location unspecified; title: M&E
-https://standbyroster.org/job/96141
+NATIONAL IC-Programme Analyst, Gender Equality and Youth Empowerment - UNFPA
+[rules 5] location unspecified; title: gender equality
+https://www.unfpa.org/jobs/national-ic-programme-analyst-gender-equality-and-youth-empowerment
 
-Junior Analytics Specialist - Spiralyze (US Only)
-[rules 3] remote; title: junior
-https://remoteOK.com/remote-jobs/remote-junior-analytics-specialist-spiralyze-1138711
+Research Recruiter - OpenAI (San Francisco)
+[rules 4] remote; title: research
+https://jobs.ashbyhq.com/openai/dce5cb86-31f1-4faa-8ed5-96fc52b0a324
 
-Research Engineer, Visual Safety New York City, NY; San Francisco, CA; Seattle, WA Apply - Anthropic (United States; United Kingdom; Canada)
+Gender Equality, Disability Equity and Social Inclusion (GEDSI) - Venture Building Coordinator - UNjobs
+[rules 4] location unspecified; title: gender equality
+https://unjobs.org/vacancies/1796792500394
+
+Programme Research and Partnership Intern, Tehran UNDP - United Nations Development Programme Tehran, Iran - StandbyRoster
+[rules 4] location unspecified; title: programme research
+https://standbyroster.org/job/96573
+
+Associate Commercial Counsel - Discord (USA)
+[rules 3] remote; title: associate
+https://jobicy.com/jobs/159673-associate-commercial-counsel-3
+
+Associate Backend Engineer - GitLab (Anywhere in the World)
+[rules 3] remote; title: associate
+https://weworkremotely.com/remote-jobs/gitlab-associate-backend-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs
+
+Research Engineer / Scientist, Pretraining Alignment New York City, NY; San Francisco, CA | New York City, NY; Seattle, WA Apply - Anthropic (United States; United Kingdom; Canada)
 [rules 3] location: united kingdom; title: research
-https://job-boards.greenhouse.io/anthropic/jobs/5503602008
+https://job-boards.greenhouse.io/anthropic/jobs/5506000008
 
-Audio Producer San Francisco, CA | New York City, NY Apply - Anthropic (United States; United Kingdom; Canada)
-[rules 3] location: united kingdom; title: producer
-https://job-boards.greenhouse.io/anthropic/jobs/5503145008
+GTM Support & Automation Analyst San Francisco, CA | New York City, NY; Seattle, WA Apply - Anthropic (United States; United Kingdom; Canada)
+[rules 3] location: united kingdom; title: analyst
+https://job-boards.greenhouse.io/anthropic/jobs/5448733008
 
-Platform Security Engineering — Robotics Security Researcher San Francisco, CA; Seattle, WA Apply - Anthropic (United States; United Kingdom; Canada)
-[rules 3] location: united kingdom; title: researcher
-https://job-boards.greenhouse.io/anthropic/jobs/5502405008
+Research Counsel, Bio & Life Sciences San Francisco, CA | New York City, NY Apply - Anthropic (United States; United Kingdom; Canada)
+[rules 3] location: united kingdom; title: research
+https://job-boards.greenhouse.io/anthropic/jobs/5505985008
 
-Security Technology Consultant Remote-Friendly (Travel Required), United States Apply - Anthropic (United States; United Kingdom; Canada)
-[rules 3] location: united kingdom; title: consultant
-https://job-boards.greenhouse.io/anthropic/jobs/5501601008
+Journalist, Australian Community Media (ACM) Australia Journalism Full Time Paid Print Posted 09/12/2026 Closing date 08/01/2027 - Telum Media (Asia-Pacific)
+[rules 3] location: asia-pacific; title: journalist
+https://www.telummedia.com/jobs/view/australia-journalist-australian-community-media-9/4nl43342v8
 
-Position Available for Lecturer ((Pediatric Dentistry ), Graduate School of Biomedical and Health Sciences)※Extended - JREC-IN (Japan)
-[rules 3] location: japan; title: graduate
-https://jrecin.jst.go.jp/seek/SeekJorDetail?id=D126120207
+Commissioning Editor, The Conversation Australia Journalism Part Time Paid Online Posted 07/12/2026 Closing date 06/01/2027 - Telum Media (Asia-Pacific)
+[rules 3] location: asia-pacific; title: editor
+https://www.telummedia.com/jobs/view/australia-commissioning-editor-the-conversation-2/rjldoodyv5
 
-Project Engineering Intern - Remote Impact
-[rules 1] location unspecified; title: intern
-https://remoteimpact.org/jobs/project-engineering-intern-key-capture-energy/
+Assistant Professorship in Catalyst Reaction Research Division (Female Applicants Only) - JREC-IN (Japan)
+[rules 3] location: japan; title: research, assistant
+https://jrecin.jst.go.jp/seek/SeekJorDetail?id=D126111133
 
-Market Modeling Analyst - Remote Impact
-[rules 1] location unspecified; title: analyst
-https://remoteimpact.org/jobs/market-modeling-analyst-electric-power-engineers/
+Consultant National en Sauvegarde Environnementale et Sociale, Bujumbura, Burundi, sur site avec missions de terrain, 13 mois, #597468 - UNICEF
+[rules 1] location unspecified; title: consultant
+https://jobs.unicef.org/jobs/consultant-national-en-sauvegarde-environnementale-et-sociale-bujumbura-burundi-sur-site-avec-missions-de-terrain-13-mois-597468-burundi
 
-HR Intern - Fast Forward
-[rules 1] location unspecified; title: intern
-https://jobs.ffwd.org/companies/giga/jobs/102236777-hr-intern#content
+National Individual Consultant for Investment in children papers’, Maseru, Lesotho, 12 months - UNICEF
+[rules 1] location unspecified; title: consultant
+https://jobs.unicef.org/jobs/national-individual-consultant-for-investment-in-children-papers-maseru-lesotho-12-months-lesotho
 
-Administrative Support Associate - Fast Forward
+Researcher, Australia Human Rights Watch Hybrid Sydney, NSW, Australia Full Time AUD 115,000 - 126,000 / year - Idealist
+[rules 1] location unspecified; title: researcher
+https://www.idealist.org/en/nonprofit-job/8c4626dc2fab483d8b22243410bc1407-researcher-australia-human-rights-watch-sydney
+
+Controller Portland VA Research Foundation Hybrid Portland, OR Full Time USD $110,000 - $120,000 / year - Idealist
+[rules 1] location unspecified; title: research
+https://www.idealist.org/en/nonprofit-job/6cc4ba44c91c41729827b95f32ac4485-controller-portland-va-research-foundation-portland
+
+Philanthropy & Strategic Partnerships Associate Lilette Advisors Hybrid Washington, DC Full Time USD $60,000 - $70,000 / year - Idealist
 [rules 1] location unspecified; title: associate
-https://jobs.ffwd.org/companies/giga/jobs/102236775-administrative-support-associate#content
+https://www.idealist.org/en/business-job/96061378185c43f1a2af20fa7ed64ab0-philanthropy-strategic-partnerships-associate-lilette-advisors-washington
 
-Expedited: Supply Chain Associate, Mogadishu - UNjobs
+Program Associate The Schmidt Family Foundation On-site San Francisco, CA Full Time USD $95,800 - $122,000 / year - Idealist
+[rules 1] location unspecified; title: associate, program associate
+https://www.idealist.org/en/nonprofit-job/85c604484b7842dca9effe8f419bbe17-program-associate-the-schmidt-family-foundation-san-francisco
+
+Corporate and Foundation Relations Manager Gulf of Maine Research Institute Hybrid Portland, ME Full Time USD $66,000 - $73,000 / year - Idealist
+[rules 1] location unspecified; title: research
+https://www.idealist.org/en/nonprofit-job/552958c518b74072972537ebd6aad200-corporate-and-foundation-relations-manager-gulf-of-maine-research-institute-portland
+
+Associate Project Engagement Manager - Remote Impact
 [rules 1] location unspecified; title: associate
-https://unjobs.org/vacancies/1796731253313
+https://remoteimpact.org/jobs/associate-project-engagement-manager-budderfly/
 
-MHPSS Technical Consultant (2ry healthcare), Beirut - UNjobs
-[rules 1] location unspecified; title: consultant
-https://unjobs.org/vacancies/1796731252613
+U.S. Operations Associate - Remote Impact
+[rules 1] location unspecified; title: associate
+https://remoteimpact.org/jobs/us-operations-associate-kiva/
 
-Climate Finance and Proposal Development Consultant - UNjobs
-[rules 1] location unspecified; title: consultant
-https://unjobs.org/vacancies/1796731246318
-
-National Consultant for the Preparation of the EIF Phase III CPD – Angola - UNjobs
-[rules 1] location unspecified; title: consultant
-https://unjobs.org/vacancies/1796731244063
-
-Project Associate UNIPOD Madagascar, Antananarivo - UNjobs
-[rules 1] location unspecified; title: associate, project associate
-https://unjobs.org/vacancies/1796716843625
-
-Political Affairs Intern - UNjobs
-[rules 1] location unspecified; title: intern
-https://unjobs.org/vacancies/1796709655339
-
-ADMINISTRATIVE ASSISTANT, G6 - UNjobs
+Client Engagement Assistant - ImpactRoles
 [rules 1] location unspecified; title: assistant
-https://unjobs.org/vacancies/1796709654959
+https://impactroles.org/jobs/client-engagement-assistant-at-unv-1784888021274701
 
-GEF 8 Great Green Wall Initiative Programme Management Associate - UNjobs
+Human Resources Associate - ImpactRoles
 [rules 1] location unspecified; title: associate
-https://unjobs.org/vacancies/1796709654564
+https://impactroles.org/jobs/human-resources-associate-at-iom-24436
 
-National Consultant– Professional Editing and Finalization of the Conference Proceedings Publication, Ulaanbaatar, Mongolia - UNjobs
-[rules 1] location unspecified; title: consultant
-https://unjobs.org/vacancies/1796706131985
-
-Public Finance & Nutrition Programme Officer, Lusaka - UNjobs
-[rules 1] location unspecified; title: programme officer
-https://unjobs.org/vacancies/1796731287517
-
-Communication Associate, Dar es Salam - UNjobs
-[rules 1] location unspecified; title: associate
-https://unjobs.org/vacancies/1796731287040
-
-Expedited SVN - Project Assistant Emergency Response, Maiduguri - UNjobs
-[rules 1] location unspecified; title: assistant, project assistant
-https://unjobs.org/vacancies/1796731251814
-
-Project Officer (Peace Building), Abuja - UNjobs
-[rules 1] location unspecified; title: project officer
-https://unjobs.org/vacancies/1796724088638
-
-Sources: 151/205 returned listings
-Problems: The Muse (error), Google DeepMind (error), Mistral AI (error), Access Now (empty), Tech Policy Press (empty), CDT (error), CIGI (error), Observer Research Foundation (error), Takshashila Institution (error), IT for Change (error), 5Rights Foundation (error), Internet Watch Foundation (error), ECPAT International (error), WeProtect Global Alliance (error), Fairplay (error), Childnet (error), Save the Children India (empty), HAQ Centre for Child Rights (error), CRY India (empty), Aarambh India (error), Cyber Peace Foundation (error), Internet Freedom Foundation (error), Teach For India (error), Pratham (error), Atlas AI Institute (error), NUS Institute of Policy Studies (empty), RSIS (error), ASEAN Secretariat (empty), KISA (error), EngageMedia (error), Government Technology Agency Bhutan (error), National Commission for Women and Children Bhutan (error), Hong Kong Polytechnic University (empty), Tencent Careers (empty), FORUM-ASIA (error), Centre for Independent Journalism Malaysia (empty), Digital Rights Foundation Pakistan (error), World Vision International (error), NCAER (error), IGES Japan (error), Fairwork (error), eSafety Commissioner Australia (error), NSPCC (empty), Civic Tech Guide Jobs (empty), Humanitaire Jobs M&E (error), IFPRI Careers (empty), GIJN Jobs (error), Ashoka Tech+Society Fellowship (error), NFER Careers (error), NFER Research Associates (error), Asian Development Bank Careers (error)
+Sources: 154/205 returned listings
+Problems: The Muse (error), Google DeepMind (error), Mistral AI (error), Tech Policy Press (empty), CDT (error), CIGI (error), Observer Research Foundation (error), Takshashila Institution (error), IT for Change (error), 5Rights Foundation (error), Internet Watch Foundation (error), ECPAT International (error), WeProtect Global Alliance (error), Fairplay (error), Childnet (error), Save the Children India (empty), HAQ Centre for Child Rights (error), CRY India (empty), Aarambh India (error), Cyber Peace Foundation (error), Internet Freedom Foundation (error), Teach For India (error), Pratham (error), Atlas AI Institute (error), RSIS (error), ASEAN Secretariat (empty), KISA (error), EngageMedia (error), Government Technology Agency Bhutan (error), National Commission for Women and Children Bhutan (error), Hong Kong Polytechnic University (empty), Tencent Careers (empty), FORUM-ASIA (error), Centre for Independent Journalism Malaysia (empty), Digital Rights Foundation Pakistan (error), World Vision International (error), NCAER (error), IGES Japan (error), Fairwork (error), eSafety Commissioner Australia (error), NSPCC (empty), Civic Tech Guide Jobs (empty), Humanitaire Jobs M&E (error), GIJN Jobs (error), Ashoka Tech+Society Fellowship (error), NFER Careers (error), NFER Research Associates (error), Asian Development Bank Careers (error)
 Skipped (no key): ReliefWeb, Adzuna India, Jooble
