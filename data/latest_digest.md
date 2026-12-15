@@ -1,125 +1,125 @@
-Job digest 2026-12-14: 30 shown (229 more held for tomorrow)
+Job digest 2026-12-15: 30 shown (239 more held for tomorrow)
 
-Data Analyst Consultant (Protection Analysis), EMOPS – GCCS-Child Protection, Geneva, Switzerland, 8.5 months, remote no travel, # 597420 - UNjobs
-[rules 5] location unspecified; title: child protection
-https://unjobs.org/vacancies/1797267652295
+Monitoring and Evaluation Officer CAR Kaga Bandoro - ChangemakerHQ
+[rules 8] location unspecified; title: monitoring and evaluation, evaluation officer
+https://changemakerhq.org/jobs/monitoring-and-evaluation-officer-car-kaga-bandoro-nrc-kaga-bandoro-45124
 
-Monitoring Evaluation and Learning Officer - Roving Afghanistan Kabul - UNjobs
-[rules 5] location unspecified; title: monitoring evaluation and learning
-https://unjobs.org/vacancies/1797267638232
+Research & Evaluation Analyst – Mixed Methods - EvaluationJobs
+[rules 7] location unspecified; title: evaluation analyst, research & evaluation
+https://evaluationjobs.org/jobs/research-evaluation-analyst-mixed-methods/
 
-Monitoring, Evaluation and Learning Officer, Amman - UNjobs
+Team Leader - Planning, Monitoring, Evaluation and Learning (PMEL), Suva, Fiji - UNjobs
 [rules 5] location unspecified; title: monitoring, evaluation and learning
-https://unjobs.org/vacancies/1797256873426
+https://unjobs.org/vacancies/1797360063804
 
-Monitoring Evaluation and Learning Officer - Roving Afghanistan Kabul - ChangemakerHQ
-[rules 5] location unspecified; title: monitoring evaluation and learning
-https://changemakerhq.org/jobs/monitoring-evaluation-and-learning-officer-roving-afghanistan-kabul-nrc-kabul-44741
-
-Monitoring, Evaluation and Learning Officer - ChangemakerHQ
+Monitoring, Evaluation and Learning Advisor - ChangemakerHQ
 [rules 5] location unspecified; title: monitoring, evaluation and learning
-https://changemakerhq.org/jobs/monitoring-evaluation-and-learning-officer-unops-amman-44905
+https://changemakerhq.org/jobs/monitoring-evaluation-and-learning-advisor-snv-dhaka-45107
 
-Individual Consultant: National Evaluation Team Member_Gender Equality and Women’s Empowerment Expert - UNFPA
-[rules 5] location unspecified; title: gender equality
-https://www.unfpa.org/jobs/individual-consultant-national-evaluation-team-membergender-equality-and-women%E2%80%99s-empowerment
+National Post: Programme Analyst, Monitoring & Evaluation (M&E), FTA, NOB, UNFPA Bangladesh, Cox's Bazar - ChangemakerHQ
+[rules 5] location unspecified; title: M&E
+https://changemakerhq.org/jobs/national-post-programme-analyst-monitoring-evaluation-m-e-fta-nob-unfpa-45100
 
-Research Analyst- Equity Capital Markets - Binance (Hong Kong,  Malaysia,  Singapore,  UAE)
-[rules 4] location: singapore; title: research, analyst
-https://jobicy.com/jobs/169024-research-analyst-equity-capital-markets
+Team Leader – Planning, Monitoring, Evaluation and Learning (PMEL) - ChangemakerHQ
+[rules 5] location unspecified; title: monitoring, evaluation and learning
+https://changemakerhq.org/jobs/team-leader-planning-monitoring-evaluation-and-learning-pmel-spc-45092
 
-Staff+ Research Engineer, RL Data San Francisco, CA Apply - Anthropic (United States; United Kingdom; Canada)
-[rules 3] location: united kingdom; title: research
-https://job-boards.greenhouse.io/anthropic/jobs/5509744008
+Programme Monitoring and Improvement (PMI) Officer, Southwest (Lagos), Lagos, Nigeria - UNjobs
+[rules 4] location unspecified; title: programme monitoring
+https://unjobs.org/vacancies/1797364088595
 
-www.isail.in Terms of Mentorship & Fellowship of the ISAIL Fellowship 2027 | ISAIL.IN - Indian Society of Artificial Intelligence and Law (Remote)
-[rules 2] remote; title: fellowship
-https://www.isail.in//isail-rules-guidelines/terms-of-mentorship-fellowship-of-the-isail-fellowship-2027
+Education Impact Research & Evaluation Consultant - EvaluationJobs
+[rules 4] location unspecified; title: research & evaluation
+https://evaluationjobs.org/jobs/education-impact-research-evaluation-consultant-3/
 
-Administrative Associate (G-6), FT, #00139238, Yaounde, Cameroon, West and Central Africa Region (WCAR) - UNICEF
-[rules 1] location unspecified; title: associate
-https://jobs.unicef.org/jobs/administrative-associate-g-6-ft-00139238-yaounde-cameroon-west-and-central-africa-region-wcar-cameroon
+Un.e Monitoring, Evaluation, Research and Learning Officer - ChangemakerHQ
+[rules 4] location unspecified; title: research and learning
+https://changemakerhq.org/jobs/un-e-monitoring-evaluation-research-and-learning-officer-plan-international-44982
 
-Programme Officer (Nutrition), (NO-1), Temporary (364 days), #00130451, Quito – Ecuador, LACR - UNICEF
-[rules 1] location unspecified; title: programme officer
-https://jobs.unicef.org/jobs/programme-officer-nutrition-no-1-temporary-364-days-00130451-quito-ecuador-lacr-ecuador
+Quality Analyst - - Inizio Medical (Philippines)
+[rules 3] remote; title: analyst
+https://jobicy.com/jobs/169221-quality-analyst
 
-Program Coordinator - Remote Impact
-[rules 1] location unspecified; title: program coordinator
-https://remoteimpact.org/jobs/program-coordinator-power-protect-operations-network-pon/
+Customer Service Operations Analyst - Instructure (Mexico)
+[rules 3] remote; title: analyst
+https://jobicy.com/jobs/169212-customer-service-operations-analyst
 
-Executive Assistant, US - Remote Impact
-[rules 1] location unspecified; title: assistant
-https://remoteimpact.org/jobs/executive-assistant-us-regulatory-assistance-project/
+Data Analyst - Tillster (USA)
+[rules 3] remote; title: analyst
+https://jobicy.com/jobs/162172-data-analyst-3
 
-Research Scientist (Marine Organic Contaminants)(P3) - ImpactRoles
-[rules 1] location unspecified; title: research
-https://impactroles.org/jobs/research-scientist-marine-organic-contaminants-p3-at-iaea-1289862
+Technical Sourcer, Research - OpenAI (San Francisco)
+[rules 3] remote; title: research
+https://jobs.ashbyhq.com/openai/fdf2201f-e2ad-4b4a-9da4-776f64b4fa62
 
-Junior sector specialist, PDS (BRAC Seed and Agro Enterprise) - Fast Forward
-[rules 1] location unspecified; title: junior
-https://jobs.ffwd.org/companies/kobotoolbox/jobs/102907530-junior-sector-specialist-pds-brac-seed-and-agro-enterprise#content
+Finance Systems Analyst, Tax San Francisco, CA Apply - Anthropic (United States; United Kingdom; Canada)
+[rules 3] location: united kingdom; title: analyst
+https://job-boards.greenhouse.io/anthropic/jobs/5510796008
 
-Junior Sector Specialist, Potato (BRAC Seed and Agro Enterprise) - Fast Forward
-[rules 1] location unspecified; title: junior
-https://jobs.ffwd.org/companies/kobotoolbox/jobs/102907518-junior-sector-specialist-potato-brac-seed-and-agro-enterprise#content
+Workday Business Systems Analyst, PATT San Francisco, CA | New York City, NY Apply - Anthropic (United States; United Kingdom; Canada)
+[rules 3] location: united kingdom; title: analyst
+https://job-boards.greenhouse.io/anthropic/jobs/5509366008
 
-Associate - State Partnerships - Fast Forward
-[rules 1] location unspecified; title: associate
-https://jobs.ffwd.org/companies/rocket-learning/jobs/102873744-associate-state-partnerships#content
+Recruitment of AIMEC Research Engineer (WAE26-003) - JREC-IN (Japan)
+[rules 3] location: japan; title: research
+https://jrecin.jst.go.jp/seek/SeekJorDetail?id=D126121070
 
-Gender Programme Officer (NO-2), FT, #137766, East Jerusalem, Palestine, MENA - UNjobs
-[rules 1] location unspecified; title: programme officer
-https://unjobs.org/vacancies/1797267654232
-
-Associate Civil Affairs Officer - UNjobs
-[rules 1] location unspecified; title: associate
-https://unjobs.org/vacancies/1797264089510
-
-Programme Officer, Partnerships & Organisational Development, Cambridge, United Kingdom - UNjobs
-[rules 1] location unspecified; title: programme officer
-https://unjobs.org/vacancies/1797189548611
-
-Project Associate - Kiwa Initiative Local Component A, Oceania Regional Office - UNjobs
-[rules 1] location unspecified; title: associate, project associate
-https://unjobs.org/vacancies/1796927922512
-
-EAGLE Montoring and Evaluation Consultant - UNjobs
-[rules 1] location unspecified; title: consultant, evaluation
-https://unjobs.org/vacancies/1797256841835
-
-Research Consultant - UNjobs
-[rules 1] location unspecified; title: research, consultant
-https://unjobs.org/vacancies/1797256842622
-
-Programme Coordinator, Male - UNjobs
-[rules 1] location unspecified; title: programme coordinator
-https://unjobs.org/vacancies/1797256889040
-
-Programme Officer (NO-2), TA,#137100, (364 days), Gaza, Palestine, MENA - UNjobs
-[rules 1] location unspecified; title: programme officer
-https://unjobs.org/vacancies/1797267659901
-
-Programme Assistant (G-5), Temporary, (364 days), #00139702, Santo Domingo – Dominican Republic, LACR - UNjobs
-[rules 1] location unspecified; title: assistant, programme assistant
-https://unjobs.org/vacancies/1797267657132
-
-International Consultant – Female Education Leaders Capacity-Building Package, 4 months, Juba, Home-based + travel, #597535 - UNjobs
+Capacity Development Platform Consultant (Nationals only), Remote with possible field missions, 8 months, Phnom Penh - UNICEF
 [rules 1] location unspecified; title: consultant
-https://unjobs.org/vacancies/1797267650209
+https://jobs.unicef.org/jobs/capacity-development-platform-consultant-nationals-only-remote-with-possible-field-missions-8-months-phnom-penh-cambodia
 
-Re-Advertisement-Communication Associate (G-6), FT, #00139566, Harare, Zimbabwe, Open to Zimbabwe Nationals Only - UNjobs
-[rules 1] location unspecified; title: associate
-https://unjobs.org/vacancies/1797267648631
+State Policy Fellowship Center on Budget and Policy Priorities On-site Honolulu, HI Full Time At least USD $50,000 / year - Idealist
+[rules 1] location unspecified; title: fellowship
+https://www.idealist.org/en/nonprofit-job/aa4cc9de5925469f8517b2334bb6e108-state-policy-fellowship-center-on-budget-and-policy-priorities-honolulu
 
-Administrative Associate (G-6), FT, #00139238, Yaounde, Cameroon, West and Central Africa Region (WCAR) - UNjobs
-[rules 1] location unspecified; title: associate
-https://unjobs.org/vacancies/1797267647788
+State Policy Fellowship Center on Budget and Policy Priorities On-site Portland, OR Full Time At least USD $50,000 / year - Idealist
+[rules 1] location unspecified; title: fellowship
+https://www.idealist.org/en/nonprofit-job/62236b55b22b4ecc9da233f35188f82a-state-policy-fellowship-center-on-budget-and-policy-priorities-portland
 
-Operations Associate (G-6), FT, #00133039, Maroua, Cameroon, WCAR - UNjobs
+State Policy Fellowship Center on Budget and Policy Priorities On-site Boise, ID Full Time At least USD $50,000 / year - Idealist
+[rules 1] location unspecified; title: fellowship
+https://www.idealist.org/en/nonprofit-job/1c2653241080413fa6240c19fb8c1fd7-state-policy-fellowship-center-on-budget-and-policy-priorities-boise
+
+State Policy Fellowship Center on Budget and Policy Priorities On-site Harrisburg, PA Full Time At least USD $50,000 / year - Idealist
+[rules 1] location unspecified; title: fellowship
+https://www.idealist.org/en/nonprofit-job/0ca18d9b08174feba4155ae64f32eb9c-state-policy-fellowship-center-on-budget-and-policy-priorities-harrisburg
+
+Legal Research and Policy Attorney Scrutinize Remote New York, US Contract/Freelance At least USD $100 / hour - Idealist
+[rules 1] location unspecified; title: research
+https://www.idealist.org/en/nonprofit-job/63a6890ba96541eb978833b22a259fe0-legal-research-and-policy-attorney-scrutinize-new-york
+
+Recruitment Associate - Remote Impact
 [rules 1] location unspecified; title: associate
-https://unjobs.org/vacancies/1797267646255
+https://remoteimpact.org/jobs/recruitment-associate-tarbell-center-for-ai-journalism/
+
+Program & Operations Associate - Remote Impact
+[rules 1] location unspecified; title: associate
+https://remoteimpact.org/jobs/program-operations-associate-teach-plus-1/
+
+New Netherland Settlers Research Assistant - Remote Impact
+[rules 1] location unspecified; title: research, assistant
+https://remoteimpact.org/jobs/new-netherland-settlers-research-assistant-new-york-genealogical-biographical-society/
+
+Executive & Foundation Associate - Remote Impact
+[rules 1] location unspecified; title: associate
+https://remoteimpact.org/jobs/executive-foundation-associate-waub-ajijaak-press-foundation/
+
+Protection Associate - ImpactRoles
+[rules 1] location unspecified; title: associate
+https://impactroles.org/jobs/protection-associate-at-unv-1784888021274885
+
+VN-US10-2026-095 Movement Operations Associate (Movement Management) - ImpactRoles
+[rules 1] location unspecified; title: associate
+https://impactroles.org/jobs/vn-us10-2026-095-movement-operations-associate-movement-management-at-iom-24453
+
+Durable Solutions Associate - ImpactRoles
+[rules 1] location unspecified; title: associate
+https://impactroles.org/jobs/durable-solutions-associate-at-unv-1784888021274880
+
+Associate Sector Specialist - Critical Raw Materials - based in Luxembourg - UNjobs
+[rules 1] location unspecified; title: associate
+https://unjobs.org/vacancies/1797358959666
 
 Sources: 152/205 returned listings
-Problems: The Muse (error), Google DeepMind (error), Mistral AI (error), Tech Policy Press (empty), CDT (error), CIGI (error), Observer Research Foundation (error), Takshashila Institution (error), IT for Change (error), 5Rights Foundation (error), Internet Watch Foundation (error), ECPAT International (error), WeProtect Global Alliance (error), Fairplay (error), Childnet (error), Save the Children India (empty), HAQ Centre for Child Rights (error), CRY India (empty), Aarambh India (error), Cyber Peace Foundation (error), Internet Freedom Foundation (error), Teach For India (error), Pratham (error), Atlas AI Institute (error), RSIS (error), ASEAN Secretariat (empty), KISA (error), EngageMedia (error), Government Technology Agency Bhutan (error), National Commission for Women and Children Bhutan (error), Hong Kong Polytechnic University (empty), Tencent Careers (empty), FORUM-ASIA (error), Centre for Independent Journalism Malaysia (empty), Asia-Pacific Institute for Broadcasting Development (error), Digital Rights Foundation Pakistan (error), Centre for Policy Research and Governance (error), World Vision International (error), NCAER (error), IGES Japan (error), Fairwork (error), eSafety Commissioner Australia (error), NSPCC (empty), Civic Tech Guide Jobs (empty), Humanitaire Jobs M&E (error), GIJN Jobs (error), Ashoka Tech+Society Fellowship (error), NFER Careers (error), NFER Research Associates (error), Asian Development Bank Careers (error)
+Problems: The Muse (error), Google DeepMind (error), Mistral AI (error), Tech Policy Press (empty), CDT (error), CIGI (error), Observer Research Foundation (error), Takshashila Institution (error), IT for Change (error), 5Rights Foundation (error), Internet Watch Foundation (error), ECPAT International (error), WeProtect Global Alliance (error), Fairplay (error), Childnet (error), Save the Children India (empty), HAQ Centre for Child Rights (error), CRY India (empty), Aarambh India (error), Cyber Peace Foundation (error), Internet Freedom Foundation (error), Teach For India (error), Pratham (error), Atlas AI Institute (error), RSIS (error), ASEAN Secretariat (empty), KISA (error), EngageMedia (error), Government Technology Agency Bhutan (error), National Commission for Women and Children Bhutan (error), Hong Kong Polytechnic University (empty), Tencent Careers (empty), FORUM-ASIA (error), Centre for Independent Journalism Malaysia (empty), Asia-Pacific Institute for Broadcasting Development (error), Digital Rights Foundation Pakistan (error), World Vision International (error), NCAER (error), IGES Japan (error), Fairwork (error), eSafety Commissioner Australia (error), NSPCC (empty), Civic Tech Guide Jobs (empty), Humanitaire Jobs M&E (error), GIJN Jobs (error), ISEAS Careers (error), Ashoka Tech+Society Fellowship (error), NFER Careers (error), NFER Research Associates (error), Asian Development Bank Careers (error)
 Skipped (no key): ReliefWeb, Adzuna India, Jooble
