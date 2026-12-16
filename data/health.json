@@ -3,7 +3,7 @@
   "name": "Remotive",
   "type": "remotive",
   "status": "ok",
-  "count": 11,
+  "count": 12,
   "error": ""
  },
  {
@@ -24,14 +24,14 @@
   "name": "Jobicy",
   "type": "jobicy",
   "status": "ok",
-  "count": 146,
+  "count": 145,
   "error": ""
  },
  {
   "name": "Working Nomads",
   "type": "workingnomads",
   "status": "ok",
-  "count": 40,
+  "count": 43,
   "error": ""
  },
  {
@@ -73,7 +73,7 @@
   "name": "Anthropic",
   "type": "greenhouse",
   "status": "ok",
-  "count": 720,
+  "count": 716,
   "error": ""
  },
  {
@@ -87,7 +87,7 @@
   "name": "Mozilla",
   "type": "greenhouse",
   "status": "ok",
-  "count": 153,
+  "count": 161,
   "error": ""
  },
  {
@@ -101,21 +101,21 @@
   "name": "OpenAI",
   "type": "ashby",
   "status": "ok",
-  "count": 903,
+  "count": 904,
   "error": ""
  },
  {
   "name": "Cohere",
   "type": "ashby",
   "status": "ok",
-  "count": 124,
+  "count": 126,
   "error": ""
  },
  {
   "name": "Perplexity",
   "type": "ashby",
   "status": "ok",
-  "count": 147,
+  "count": 145,
   "error": ""
  },
  {
@@ -171,15 +171,15 @@
   "name": "Impactpool",
   "type": "page",
   "status": "ok",
-  "count": 45,
+  "count": 44,
   "error": ""
  },
  {
   "name": "Wantedly",
   "type": "page",
-  "status": "ok",
-  "count": 1,
-  "error": ""
+  "status": "error",
+  "count": 0,
+  "error": "HTTP 503 from https://www.wantedly.com/projects"
  },
  {
   "name": "Tech Policy Press",
@@ -262,28 +262,28 @@
   "name": "Thorn",
   "type": "greenhouse",
   "status": "ok",
-  "count": 3,
+  "count": 4,
   "error": ""
  },
  {
   "name": "Discord",
   "type": "greenhouse",
   "status": "ok",
-  "count": 28,
+  "count": 26,
   "error": ""
  },
  {
   "name": "Roblox",
   "type": "greenhouse",
   "status": "ok",
-  "count": 253,
+  "count": 258,
   "error": ""
  },
  {
   "name": "Pinterest",
   "type": "greenhouse",
   "status": "ok",
-  "count": 137,
+  "count": 136,
   "error": ""
  },
  {
@@ -304,15 +304,15 @@
   "name": "Coursera",
   "type": "greenhouse",
   "status": "ok",
-  "count": 33,
+  "count": 31,
   "error": ""
  },
  {
   "name": "UNICEF",
   "type": "page",
-  "status": "ok",
-  "count": 30,
-  "error": ""
+  "status": "error",
+  "count": 0,
+  "error": "HTTPSConnectionPool(host='jobs.unicef.org', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: cer"
  },
  {
   "name": "5Rights Foundation",
@@ -382,7 +382,7 @@
   "type": "page",
   "status": "error",
   "count": 0,
-  "error": "HTTP 403 from https://www.haqcrc.org/careers/"
+  "error": "HTTPSConnectionPool(host='www.haqcrc.org', port=443): Max retries exceeded with url: /careers/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.haqcrc.org', port=443) at 0x74f4a4ee0b00>, 'Con"
  },
  {
   "name": "CRY India",
@@ -486,7 +486,7 @@
   "name": "KISDI",
   "type": "page",
   "status": "ok",
-  "count": 33,
+  "count": 31,
   "error": ""
  },
  {
@@ -592,7 +592,7 @@
   "type": "page",
   "status": "error",
   "count": 0,
-  "error": "HTTPSConnectionPool(host='ncwc.gov.bt', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='ncwc.gov.bt', port=443) at 0x7447cadaec60>, 'Connection to ncw"
+  "error": "HTTPSConnectionPool(host='ncwc.gov.bt', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='ncwc.gov.bt', port=443) at 0x74f4a4ee0da0>, 'Connection to ncw"
  },
  {
   "name": "Bhutan Media Foundation",
@@ -702,9 +702,9 @@
  {
   "name": "Asia-Pacific Institute for Broadcasting Development",
   "type": "page",
-  "status": "error",
-  "count": 0,
-  "error": "HTTP 500 from https://aibd.org.my/"
+  "status": "ok",
+  "count": 31,
+  "error": ""
  },
  {
   "name": "Open Rights Group",
@@ -899,7 +899,7 @@
   "name": "Anthropic Economics and Policy Fellows",
   "type": "page",
   "status": "ok",
-  "count": 705,
+  "count": 701,
   "error": ""
  },
  {
@@ -1004,14 +1004,14 @@
   "name": "Remote Impact",
   "type": "page",
   "status": "ok",
-  "count": 125,
+  "count": 122,
   "error": ""
  },
  {
   "name": "ImpactRoles",
   "type": "page",
   "status": "ok",
-  "count": 70,
+  "count": 71,
   "error": ""
  },
  {
@@ -1025,14 +1025,14 @@
   "name": "Fast Forward Jobs",
   "type": "page",
   "status": "ok",
-  "count": 47,
+  "count": 54,
   "error": ""
  },
  {
   "name": "UNjobs Evaluation",
   "type": "page",
   "status": "ok",
-  "count": 49,
+  "count": 50,
   "error": ""
  },
  {
@@ -1067,14 +1067,14 @@
   "name": "StandbyRoster M&E",
   "type": "page",
   "status": "ok",
-  "count": 89,
+  "count": 88,
   "error": ""
  },
  {
   "name": "StandbyRoster Research",
   "type": "page",
   "status": "ok",
-  "count": 92,
+  "count": 90,
   "error": ""
  },
  {
@@ -1095,7 +1095,7 @@
   "name": "UN Careers Hub M&E",
   "type": "page",
   "status": "ok",
-  "count": 24,
+  "count": 27,
   "error": ""
  },
  {
@@ -1165,7 +1165,7 @@
   "name": "WRI Careers",
   "type": "page",
   "status": "ok",
-  "count": 80,
+  "count": 83,
   "error": ""
  },
  {
@@ -1200,7 +1200,7 @@
   "name": "Journo Resources Jobs",
   "type": "page",
   "status": "ok",
-  "count": 87,
+  "count": 109,
   "error": ""
  },
  {
@@ -1242,7 +1242,7 @@
   "name": "ICFJ Opportunities",
   "type": "page",
   "status": "ok",
-  "count": 41,
+  "count": 48,
   "error": ""
  },
  {
@@ -1410,7 +1410,7 @@
   "name": "Telum Media Journalism Jobs",
   "type": "page",
   "status": "ok",
-  "count": 31,
+  "count": 33,
   "error": ""
  },
  {
@@ -1424,7 +1424,7 @@
   "name": "JREC-IN Research Jobs",
   "type": "page",
   "status": "ok",
-  "count": 102,
+  "count": 101,
   "error": ""
  },
  {
