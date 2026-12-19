@@ -1,124 +1,124 @@
-Job digest 2026-12-18: 30 shown (235 more held for tomorrow)
+Job digest 2026-12-19: 30 shown (234 more held for tomorrow)
 
-Project Analyst - Monitoring and Evaluation - ImpactRoles
+Monitoring, Evaluation, Learning and Knowledge Management (MEL/KM) Specialist, Kampala - UNjobs
+[rules 5] location unspecified; title: MEL
+https://unjobs.org/vacancies/1797657150367
+
+Project Associate – M&E, Gender UNV - United Nations Volunteers Mumbai, India Junior Closes 01 Jan 2027 - StandbyRoster
+[rules 5] location unspecified; title: M&E
+https://standbyroster.org/job/100956
+
+Project Analyst - Monitoring and Evaluation UNV - United Nations Volunteers Vietnam Mid Closes 01 Jan 2027 - StandbyRoster
 [rules 5] location unspecified; title: monitoring and evaluation
-https://impactroles.org/jobs/project-analyst-monitoring-and-evaluation-at-unv-1784888021274504
+https://standbyroster.org/job/100797
 
-Project Associate – M&E, Gender - ChangemakerHQ
+Project Associate – M&E, Gender UNDP - United Nations Development Programme Mumbai, India - StandbyRoster
 [rules 5] location unspecified; title: M&E
-https://changemakerhq.org/jobs/project-associate-m-e-gender-unv-46319
+https://standbyroster.org/job/100722
 
-Anticipatory Action Monitoring, Evaluation and Learning Specialist - ChangemakerHQ
-[rules 5] location unspecified; title: monitoring, evaluation and learning
-https://changemakerhq.org/jobs/anticipatory-action-monitoring-evaluation-and-learning-specialist-fao-based-46036
+Project Analyst - Monitoring and Evaluation, Hanoi UNDP - United Nations Development Programme Hanoi, Viet Nam, Vietnam - StandbyRoster
+[rules 5] location unspecified; title: monitoring and evaluation
+https://standbyroster.org/job/100652
 
-Three National Evaluators – Criminal Justice Programme Evaluation (Mali, Burkina Faso and Niger) – SEA - ChangemakerHQ
-[rules 5] location unspecified; title: programme evaluation
-https://changemakerhq.org/jobs/three-national-evaluators-criminal-justice-programme-evaluation-mali-burkina-46068
+MEL Consultant - Impact reporting - ChangemakerHQ
+[rules 5] location unspecified; title: MEL
+https://changemakerhq.org/jobs/mel-consultant-impact-reporting-acaps-46390
 
-Evaluation Expert – Criminal Justice Programme Evaluation (Mali, Burkina Faso and Niger) – SEA - ChangemakerHQ
-[rules 5] location unspecified; title: programme evaluation
-https://changemakerhq.org/jobs/evaluation-expert-criminal-justice-programme-evaluation-mali-burkina-faso-and-46067
+Project Analyst - Monitoring and Evaluation - ChangemakerHQ
+[rules 5] location unspecified; title: monitoring and evaluation
+https://changemakerhq.org/jobs/project-analyst-monitoring-and-evaluation-unv-46369
 
-South Sudan Research and M&E Field Manager - ChangemakerHQ
-[rules 5] location unspecified; title: M&E
-https://changemakerhq.org/jobs/south-sudan-research-and-m-e-field-manager-stoos-45928
+Monitoring, Evaluation, Learning and Knowledge Management (MEL/KM) Specialist - ChangemakerHQ
+[rules 5] location unspecified; title: MEL
+https://changemakerhq.org/jobs/monitoring-evaluation-learning-and-knowledge-management-mel-km-specialist-msh-46623
 
-Associate Quality Analyst - Generative AI Data Quality - Welo Global (Mexico)
-[rules 4] remote; title: analyst, associate
-https://jobicy.com/jobs/169593-associate-quality-analyst-generative-ai-data-quality
+MEL Consultant - Impact reporting - UN Careers Hub
+[rules 5] location unspecified; title: MEL
+https://uncareershub.org/jobs/acaps-mel-consultant-impact-reporting-4243467
 
-Evaluation Officer - UK Evaluation Society
-[rules 4] location unspecified; title: evaluation officer
-https://evaluation.org.uk/jobs-and-tenders/jobs/evaluation-officer-2/
+UNHCR Child Protection Project Manager (Cairo) - UNjobs
+[rules 4] location unspecified; title: child protection
+https://unjobs.org/vacancies/1797656536397
 
-Monitoring & Evaluation Associate UNV - United Nations Volunteers Ghana Volunteer Closes 31 Dec 2026 - StandbyRoster
-[rules 4] location unspecified; title: evaluation associate
-https://standbyroster.org/job/100360
+GEF Project Evaluation Specialist FAO - Food and Agriculture Organization of the United Nations Pacific Consultant Closes 30 Dec 2026 - StandbyRoster
+[rules 4] location unspecified; title: evaluation specialist
+https://standbyroster.org/job/100830
 
-Monitoring & Evaluation Associate, Accra UNFPA - United Nations Population Fund Accra, Ghana - StandbyRoster
-[rules 4] location unspecified; title: evaluation associate
-https://standbyroster.org/job/100105
+GEF Project Evaluation Specialist - ChangemakerHQ
+[rules 4] location unspecified; title: evaluation specialist
+https://changemakerhq.org/jobs/gef-project-evaluation-specialist-fao-various-locations-46419
 
-Monitoring & Evaluation Associate - ChangemakerHQ
-[rules 4] location unspecified; title: evaluation associate
-https://changemakerhq.org/jobs/monitoring-evaluation-associate-unv-46060
+Junior Databricks Engineer - Edgewater Federal Solutions (United States)
+[rules 3] remote; title: junior
+https://himalayas.app/companies/edgewater-federal-solutions/jobs/junior-databricks-engineer?utm_source=api
 
-Implementation Consultant - Hudl (China)
-[rules 3] remote; title: consultant
-https://jobicy.com/jobs/169645-implementation-consultant-6
+Associate Manager, Support Delivery - Motive (Mexico)
+[rules 3] remote; title: associate
+https://jobicy.com/jobs/169716-associate-manager-support-delivery
 
-CX Insights Analyst - Instructure (Mexico)
-[rules 3] remote; title: analyst
-https://jobicy.com/jobs/169667-cx-insights-analyst
+Research Operations, Security Labs San Francisco, CA Apply - Anthropic (United States; United Kingdom; Canada)
+[rules 3] location: united kingdom; title: research
+https://job-boards.greenhouse.io/anthropic/jobs/5514560008
 
-National Consultant: Technical Review, Editing and Proofreading of Social Protection Reports for Publication, 3 weeks, Ulaanbaatar, Mongolia - UNICEF
-[rules 2] location unspecified; title: consultant
-https://jobs.unicef.org/jobs/national-consultant-technical-review-editing-and-proofreading-of-social-protection-reports-for-publication-3-weeks-ulaanbaatar-mongolia-mongolia
+Associate Applied AI, Rotational Program San Francisco, CA Apply - Anthropic (United States; United Kingdom; Canada)
+[rules 3] location: united kingdom; title: associate
+https://job-boards.greenhouse.io/anthropic/jobs/5446014008
 
-Environmental Campaign Associate Environment America Hybrid Philadelphia, PA Full Time USD $40,000 / year - Idealist
-[rules 1] location unspecified; title: associate
-https://www.idealist.org/en/nonprofit-job/185589ce6c37468ab2ddd7935faaa2c5-environmental-campaign-associate-environment-america-philadelphia
+Recruitment of Assistant Instructors for the Registered Dietitian Training Course at Ryukoku University - JREC-IN (Japan)
+[rules 3] location: japan; title: assistant
+https://jrecin.jst.go.jp/seek/SeekJorDetail?id=D126121390
 
-Policy Associate/Advisor, Farmed Animal Program Animal Welfare Institute Remote United States Full Time USD $57,000 - $98,000 / year - Idealist
-[rules 1] location unspecified; title: associate
-https://www.idealist.org/en/nonprofit-job/9f8d1328be5340dfb76e476f4d49421c-policy-associateadvisor-farmed-animal-program-animal-welfare-institute-washington
+Call for Technical Staff Position（AIST, Artificial Intelligence Research Center, Computer Vision and Robot Learning） - JREC-IN (Japan)
+[rules 3] location: japan; title: research
+https://jrecin.jst.go.jp/seek/SeekJorDetail?id=D126111570
 
-Sojourners Fellowship Program Sojourners Hybrid Washington, DC Full Time USD $700 / month - Idealist
-[rules 1] location unspecified; title: fellowship
-https://www.idealist.org/en/nonprofit-job/e7ba81f53bf6437f84f96e4f6cbe5ef6-sojourners-fellowship-program-sojourners-washington
-
-2027-2029 Open Horizon DC Justice Fellow DC Justice Lab Hybrid District of Columbia, US Full Time USD $66,950 / year - Idealist
-[rules 1] location unspecified; title: fellow
-https://www.idealist.org/en/nonprofit-job/4b2f02d2f2b2494ca4659f07b0593588-2027-2029-open-horizon-dc-justice-fellow-dc-justice-lab-washington
-
-Program Coordinator Seismological Society of America Hybrid California, US Full Time At least USD $75,000 / year - Idealist
-[rules 1] location unspecified; title: program coordinator
-https://www.idealist.org/en/nonprofit-job/2fb559cd2ec943fd8575c65984bc60ea-program-coordinator-seismological-society-of-america-albany
-
-Assistant General Counsel, Transactions - Remote Impact
+New job: Legal and Policy Assistant EC - European Commission Brussels AST 1 - AST 3 - Impactpool
 [rules 1] location unspecified; title: assistant
-https://remoteimpact.org/jobs/assistant-general-counsel-transactions-crux-climate-1/
+https://www.impactpool.org/jobs/1254710
 
-Associate, Structuring (Tax/Preferred Equity) - Remote Impact
-[rules 1] location unspecified; title: associate
-https://remoteimpact.org/jobs/associate-structuring-taxpreferred-equity-crux-climate-2/
+New job: Policy Assistant - Civil Military Relations Assistant EC - European Commission Brussels AST 1 - AST 3 - Impactpool
+[rules 1] location unspecified; title: assistant
+https://www.impactpool.org/jobs/1254712
 
-Associate, Structuring (Debt Capital Markets) - Remote Impact
-[rules 1] location unspecified; title: associate
-https://remoteimpact.org/jobs/associate-structuring-debt-capital-markets-crux-climate-2/
+Data Research Analysts - CSET
+[rules 1] location unspecified; title: research
+https://cset.georgetown.edu/job/data-research-analyst-2/
 
-UN Women: Monitoring and Reporting International Consultant, Bangkok, Thailand - ImpactRoles
-[rules 1] location unspecified; title: consultant, monitoring
-https://impactroles.org/jobs/un-women-monitoring-and-reporting-international-consultant-bangkok-thailand-at-u-38697
+Executive Assistant (G-5), FT, #00102985, San Jose - Costa Rica, LACR - UNICEF
+[rules 1] location unspecified; title: assistant
+https://jobs.unicef.org/jobs/executive-assistant-g-5-ft-00102985-san-jose-costa-rica-lacr-costa-rica
 
-Consultant – United Nations Partner Portal (UNPP) Institutional Guidance, Partner Guidance and Operational Tools - ImpactRoles
+Legal Research Fellow - Remote Impact
+[rules 1] location unspecified; title: research, research fellow
+https://remoteimpact.org/jobs/legal-research-fellow-nonhuman-rights-project/
+
+Research Scientist, Neural Networks - Remote Impact
+[rules 1] location unspecified; title: research
+https://remoteimpact.org/jobs/research-scientist-neural-networks-iliad/
+
+Mid-level Consultant 1 - ImpactRoles
 [rules 1] location unspecified; title: consultant
-https://impactroles.org/jobs/consultant-united-nations-partner-portal-unpp-institutional-guidance-partner-gui-24449
+https://impactroles.org/jobs/mid-level-consultant-1-at-unesco-1378057957
 
-Expedited: Core Pipeline Associate - ImpactRoles
-[rules 1] location unspecified; title: associate
-https://impactroles.org/jobs/expedited-core-pipeline-associate-at-iom-24655
-
-Local Consultant CC-2026-25 - ImpactRoles
+Roster - Green Digital transformation Consultant - ImpactRoles
 [rules 1] location unspecified; title: consultant
-https://impactroles.org/jobs/local-consultant-cc-2026-25-at-iom-24653
+https://impactroles.org/jobs/roster-green-digital-transformation-consultant-at-itu-1152178755
 
-Research Assistant / Researcher Dense and Green Cities - Fast Forward
-[rules 1] location unspecified; title: research, researcher
-https://jobs.ffwd.org/companies/immigration-policy-lab/jobs/103265594-research-assistant-researcher-dense-and-green-cities#content
+Associate, Quality Engineer - Corporate Functions - ImpactRoles
+[rules 1] location unspecified; title: associate
+https://impactroles.org/jobs/associate-quality-engineer-corporate-functions-at-ebrd-1404423333
 
-Programme Assistant - UNjobs
-[rules 1] location unspecified; title: assistant, programme assistant
-https://unjobs.org/vacancies/1797343295599
+Roster - Evaluation Consultant - ImpactRoles
+[rules 1] location unspecified; title: consultant, evaluation
+https://impactroles.org/jobs/roster-evaluation-consultant-at-itu-1350959255
 
-Project Officer, Vienna - UNjobs
-[rules 1] location unspecified; title: project officer
-https://unjobs.org/vacancies/1797570106562
+Team Assistant - ImpactRoles
+[rules 1] location unspecified; title: assistant
+https://impactroles.org/jobs/team-assistant-at-world-bank-group-39857
 
-Research Assistant - HIM-SAY Process Evaluation - UNjobs
-[rules 1] location unspecified; title: research, assistant
-https://unjobs.org/vacancies/1797362886449
+Associate Programme Officer, P.2 (Fixed-term - 1 year) - ImpactRoles
+[rules 1] location unspecified; title: associate, programme officer
+https://impactroles.org/jobs/associate-programme-officer-p-2-fixed-term-1-year-at-united-nations-other-agenci-38709
 
 Sources: 150/205 returned listings
 Problems: The Muse (error), Google DeepMind (error), Mistral AI (error), Wantedly (error), Tech Policy Press (empty), CDT (error), CIGI (error), Observer Research Foundation (error), Takshashila Institution (error), IT for Change (error), Coursera (empty), 5Rights Foundation (error), Internet Watch Foundation (error), ECPAT International (error), WeProtect Global Alliance (error), Fairplay (error), Childnet (error), Save the Children India (empty), HAQ Centre for Child Rights (error), CRY India (empty), Aarambh India (error), Cyber Peace Foundation (error), Internet Freedom Foundation (error), Teach For India (error), Pratham (error), Atlas AI Institute (error), RSIS (error), ASEAN Secretariat (empty), KISA (error), EngageMedia (error), Government Technology Agency Bhutan (error), National Commission for Women and Children Bhutan (error), Hong Kong Polytechnic University (empty), Tencent Careers (empty), FORUM-ASIA (error), Centre for Independent Journalism Malaysia (empty), Digital Rights Foundation Pakistan (error), World Vision International (error), NCAER (error), IGES Japan (error), Fairwork (error), eSafety Commissioner Australia (error), Information Commissioner's Office (error), NSPCC (empty), Civic Tech Guide Jobs (empty), Humanitaire Jobs M&E (error), GIJN Jobs (error), ISEAS Careers (error), Ashoka Tech+Society Fellowship (error), NFER Careers (error), NFER Research Associates (error), Asian Development Bank Careers (error)
