@@ -3,7 +3,7 @@
   "name": "Remotive",
   "type": "remotive",
   "status": "ok",
-  "count": 14,
+  "count": 13,
   "error": ""
  },
  {
@@ -24,14 +24,14 @@
   "name": "Jobicy",
   "type": "jobicy",
   "status": "ok",
-  "count": 151,
+  "count": 142,
   "error": ""
  },
  {
   "name": "Working Nomads",
   "type": "workingnomads",
   "status": "ok",
-  "count": 38,
+  "count": 39,
   "error": ""
  },
  {
@@ -73,7 +73,7 @@
   "name": "Anthropic",
   "type": "greenhouse",
   "status": "ok",
-  "count": 722,
+  "count": 732,
   "error": ""
  },
  {
@@ -87,35 +87,35 @@
   "name": "Mozilla",
   "type": "greenhouse",
   "status": "ok",
-  "count": 152,
+  "count": 156,
   "error": ""
  },
  {
   "name": "Wikimedia",
   "type": "greenhouse",
   "status": "ok",
-  "count": 14,
+  "count": 15,
   "error": ""
  },
  {
   "name": "OpenAI",
   "type": "ashby",
   "status": "ok",
-  "count": 907,
+  "count": 893,
   "error": ""
  },
  {
   "name": "Cohere",
   "type": "ashby",
   "status": "ok",
-  "count": 135,
+  "count": 139,
   "error": ""
  },
  {
   "name": "Perplexity",
   "type": "ashby",
   "status": "ok",
-  "count": 152,
+  "count": 151,
   "error": ""
  },
  {
@@ -171,7 +171,7 @@
   "name": "Impactpool",
   "type": "page",
   "status": "ok",
-  "count": 45,
+  "count": 46,
   "error": ""
  },
  {
@@ -219,9 +219,9 @@
  {
   "name": "ARTICLE 19",
   "type": "page",
-  "status": "ok",
-  "count": 44,
-  "error": ""
+  "status": "error",
+  "count": 0,
+  "error": "HTTP 403 from https://www.article19.org/careers/"
  },
  {
   "name": "CIGI",
@@ -269,7 +269,7 @@
   "name": "Discord",
   "type": "greenhouse",
   "status": "ok",
-  "count": 23,
+  "count": 24,
   "error": ""
  },
  {
@@ -283,7 +283,7 @@
   "name": "Pinterest",
   "type": "greenhouse",
   "status": "ok",
-  "count": 128,
+  "count": 127,
   "error": ""
  },
  {
@@ -311,7 +311,7 @@
   "name": "UNICEF",
   "type": "page",
   "status": "ok",
-  "count": 31,
+  "count": 30,
   "error": ""
  },
  {
@@ -382,7 +382,7 @@
   "type": "page",
   "status": "error",
   "count": 0,
-  "error": "HTTPSConnectionPool(host='www.haqcrc.org', port=443): Max retries exceeded with url: /careers/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.haqcrc.org', port=443) at 0x7f1ae024ff20>, 'Con"
+  "error": "HTTP 403 from https://www.haqcrc.org/careers/"
  },
  {
   "name": "CRY India",
@@ -585,14 +585,14 @@
   "type": "page",
   "status": "error",
   "count": 0,
-  "error": "HTTPSConnectionPool(host='www.tech.gov.bt', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: sel"
+  "error": "HTTPSConnectionPool(host='www.tech.gov.bt', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.tech.gov.bt', port=443): Failed to resolve 'www.tech.g"
  },
  {
   "name": "National Commission for Women and Children Bhutan",
   "type": "page",
   "status": "error",
   "count": 0,
-  "error": "HTTPSConnectionPool(host='ncwc.gov.bt', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='ncwc.gov.bt', port=443) at 0x7f1af07b00b0>, 'Connection to ncw"
+  "error": "HTTPSConnectionPool(host='ncwc.gov.bt', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='ncwc.gov.bt', port=443): Failed to resolve 'ncwc.gov.bt' ([Err"
  },
  {
   "name": "Bhutan Media Foundation",
@@ -604,9 +604,9 @@
  {
   "name": "Centre for Bhutan and GNH Studies",
   "type": "page",
-  "status": "ok",
-  "count": 37,
-  "error": ""
+  "status": "error",
+  "count": 0,
+  "error": "HTTPSConnectionPool(host='www.bhutanstudies.org.bt', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.bhutanstudies.org.bt', port=443): Failed to r"
  },
  {
   "name": "UNFPA Bhutan",
@@ -632,9 +632,9 @@
  {
   "name": "Royal Civil Service Commission Bhutan",
   "type": "page",
-  "status": "ok",
-  "count": 63,
-  "error": ""
+  "status": "error",
+  "count": 0,
+  "error": "HTTPSConnectionPool(host='www.rcsc.gov.bt', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.rcsc.gov.bt', port=443): Failed to resolve 'www.rcsc.g"
  },
  {
   "name": "Hong Kong Productivity Council",
@@ -899,7 +899,7 @@
   "name": "Anthropic Economics and Policy Fellows",
   "type": "page",
   "status": "ok",
-  "count": 707,
+  "count": 715,
   "error": ""
  },
  {
@@ -997,14 +997,14 @@
   "name": "Idealist Research and Social Science Jobs",
   "type": "page",
   "status": "ok",
-  "count": 62,
+  "count": 65,
   "error": ""
  },
  {
   "name": "Remote Impact",
   "type": "page",
   "status": "ok",
-  "count": 118,
+  "count": 117,
   "error": ""
  },
  {
@@ -1025,7 +1025,7 @@
   "name": "Fast Forward Jobs",
   "type": "page",
   "status": "ok",
-  "count": 55,
+  "count": 50,
   "error": ""
  },
  {
@@ -1039,14 +1039,14 @@
   "name": "UNjobs Monitoring and Evaluation",
   "type": "page",
   "status": "ok",
-  "count": 50,
+  "count": 49,
   "error": ""
  },
  {
   "name": "UNjobs Impact Evaluation",
   "type": "page",
   "status": "ok",
-  "count": 47,
+  "count": 46,
   "error": ""
  },
  {
@@ -1067,7 +1067,7 @@
   "name": "StandbyRoster M&E",
   "type": "page",
   "status": "ok",
-  "count": 84,
+  "count": 83,
   "error": ""
  },
  {
@@ -1088,14 +1088,14 @@
   "name": "ChangemakerHQ M&E and Research",
   "type": "page",
   "status": "ok",
-  "count": 80,
+  "count": 81,
   "error": ""
  },
  {
   "name": "UN Careers Hub M&E",
   "type": "page",
   "status": "ok",
-  "count": 34,
+  "count": 37,
   "error": ""
  },
  {
@@ -1116,7 +1116,7 @@
   "name": "3ie Careers",
   "type": "page",
   "status": "ok",
-  "count": 5,
+  "count": 6,
   "error": ""
  },
  {
@@ -1165,7 +1165,7 @@
   "name": "WRI Careers",
   "type": "page",
   "status": "ok",
-  "count": 82,
+  "count": 78,
   "error": ""
  },
  {
@@ -1200,7 +1200,7 @@
   "name": "Journo Resources Jobs",
   "type": "page",
   "status": "ok",
-  "count": 101,
+  "count": 86,
   "error": ""
  },
  {
@@ -1396,7 +1396,7 @@
   "name": "KDI Careers",
   "type": "page",
   "status": "ok",
-  "count": 51,
+  "count": 50,
   "error": ""
  },
  {
@@ -1424,7 +1424,7 @@
   "name": "JREC-IN Research Jobs",
   "type": "page",
   "status": "ok",
-  "count": 105,
+  "count": 107,
   "error": ""
  },
  {

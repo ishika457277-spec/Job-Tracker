@@ -1,125 +1,125 @@
-Job digest 2026-12-21: 30 shown (207 more held for tomorrow)
+Job digest 2026-12-22: 30 shown (233 more held for tomorrow)
 
-NATIONAL POST: Monitoring and Evaluation (M&E) Associate, Yangon, Myanmar, G7, FTA - UNFPA
+REAP Field Monitoring and Evaluation (M&E) Officer, Lusaka - UNjobs
 [rules 9] location unspecified; title: monitoring and evaluation, M&E
-https://www.unfpa.org/jobs/national-post-monitoring-and-evaluation-me-associate-yangon-myanmar-g7-fta
+https://unjobs.org/vacancies/1797915778075
 
-Assistant General Counsel - Thomson Reuters (Europe)
-[rules 7] location: europe; title: assistant
-https://remoteOK.com/remote-jobs/remote-assistant-general-counsel-thomson-reuters-1139308
+Impact Evaluation Specialist, Rome, Italy UNICEF - United Nations Children's Fund Rome, Italy P-4 - StandbyRoster
+[rules 8] location unspecified; title: impact evaluation, evaluation specialist
+https://standbyroster.org/job/101402
 
-M&E and Gender Analyst, NPSA-8, DS - Tashkent, National Position - ChangemakerHQ
+Monitoring & Evaluation (M&E) Expert UNV - United Nations Volunteers Volunteer Closes 04 Jan 2027 - StandbyRoster
 [rules 5] location unspecified; title: M&E
-https://changemakerhq.org/jobs/m-e-and-gender-analyst-npsa-8-ds-tashkent-national-position-undp-tashkent-46797
+https://standbyroster.org/job/101629
 
-Customer Success Lead - dscout (USA)
-[rules 4] remote
-https://jobicy.com/jobs/163474-customer-success-lead-4
+M&E and Gender Analyst, Tashkent UNDP - United Nations Development Programme Tashkent, Uzbekistan - StandbyRoster
+[rules 5] location unspecified; title: M&E
+https://standbyroster.org/job/101490
 
-Technical Threat Investigator (Violent Activities) - OpenAI (New York City)
-[rules 4] remote
-https://jobs.ashbyhq.com/openai/f50a8575-731e-4ce2-94c8-e28fb82adfb0
+Monitoring & Evaluation (M&E) Expert, New Delhi UNDP - United Nations Development Programme New Delhi, India - StandbyRoster
+[rules 5] location unspecified; title: M&E
+https://standbyroster.org/job/101443
 
-Gender Equality, Disability and Social Inclusion (GEDSI) Officer, Funafuti - UNjobs
+Regional HGBF Monitoring, Evaluation & Learning (MEL) Manager- Colombia or Guatemala - ChangemakerHQ
+[rules 5] location unspecified; title: MEL
+https://changemakerhq.org/jobs/regional-hgbf-monitoring-evaluation-learning-mel-manager-colombia-or-guatemala-47157
+
+Monitoring & Evaluation (M&E) Expert - ChangemakerHQ
+[rules 5] location unspecified; title: M&E
+https://changemakerhq.org/jobs/monitoring-evaluation-m-e-expert-unv-46885
+
+Research and Technical Assistant (IC) Project on Arab Digital Inclusion Platform (ADIP) - ChangemakerHQ
+[rules 5] location unspecified; title: digital inclusion
+https://changemakerhq.org/jobs/research-and-technical-assistant-ic-project-on-arab-digital-inclusion-platform-47026
+
+Regional HGBF Monitoring, Evaluation &amp; Learning (MEL) Manager- Colombia or Guatemala - ChangemakerHQ
+[rules 5] location unspecified; title: MEL
+https://changemakerhq.org/jobs/regional-hgbf-monitoring-evaluation-amp-learning-mel-manager-colombia-or-47095
+
+Regional HGBF Monitoring, Evaluation & Learning (MEL) Manager- Colombia or Guatemala - UN Careers Hub
+[rules 5] location unspecified; title: MEL
+https://uncareershub.org/jobs/prosper-global-regional-hgbf-monitoring-evaluation-learning-mel-manager-colombia-or-guatemala-4243898
+
+Contract Support Analyst - Ping Identity (UK Only)
+[rules 4] location: uk; title: analyst
+https://weworkremotely.com/remote-jobs/ping-identity-contract-support-analyst?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs
+
+Responsible AI Engineer - Fast Forward
+[rules 4] location unspecified; title: responsible AI
+https://www.mentormecollective.org/role-responsible-ai-engineer?utm_source=Fast+Forward+job+board&utm_medium=getro.com&gh_src=Fast+Forward+job+board
+
+Research and Policy Analyst, Colombo - UNjobs
+[rules 4] location unspecified; title: policy analyst
+https://unjobs.org/vacancies/1797926498549
+
+Field Gender Equality and Social Inclusion (GESI) Officer, Lusaka - UNjobs
 [rules 4] location unspecified; title: gender equality
-https://unjobs.org/vacancies/1797829302321
+https://unjobs.org/vacancies/1797915777543
 
-The Lake Tanganyika Basin MEL Lead - ChangemakerHQ
-[rules 4] location unspecified; title: MEL
-https://changemakerhq.org/jobs/the-lake-tanganyika-basin-mel-lead-tnc-tuungane-32195
+Planning, Monitoring & Evaluation Specialist, Dushanbe, Tajikistan UNICEF - United Nations Children's Fund Dushanbe, Tajikistan - StandbyRoster
+[rules 4] location unspecified; title: evaluation specialist
+https://standbyroster.org/job/101395
 
-Assistant professors (PIs) at Frontier Research Institute for Interdisciplinary Sciences (Research Field 2/2) - JREC-IN (Japan)
-[rules 3] location: japan; title: research, assistant
-https://jrecin.jst.go.jp/seek/SeekJorDetail?id=D126121528
+UNRSF Results-Based Management Consultant UNECE - Economic Commission for Europe Geneva, Switzerland Closes 27 Dec 2026 (5d left) - StandbyRoster
+[rules 4] location unspecified; title: results-based management
+https://standbyroster.org/job/101386
 
-National Consultant: Technical Support for School Dormitory and Meal Financing Reforms, 40 days, Ulaanbaatar, Mongolia - UNICEF
+UNRSF Results-Based Management Consultant Economic Commission for Europe Geneva, Switzerland CON Closes 27 Dec 2026 (5d left) - StandbyRoster
+[rules 4] location unspecified; title: results-based management
+https://standbyroster.org/job/101343
+
+Sanctions Operations Analyst New York City, NY; San Francisco, CA; Washington, DC Apply - Anthropic (United States; United Kingdom; Canada)
+[rules 3] location: united kingdom; title: analyst
+https://job-boards.greenhouse.io/anthropic/jobs/5515221008
+
+English teaching position (Part-time lecturer in Graduate School EAP/ESP Program大学院技術英語) - JREC-IN (Japan)
+[rules 3] location: japan; title: graduate
+https://jrecin.jst.go.jp/seek/SeekJorDetail?id=D126102119
+
+High-Net-Worth Individual Engagement Consultant (GCC), Gulf Area Office (GAO), 4 months, Office based with travel - UNICEF
 [rules 1] location unspecified; title: consultant
-https://jobs.unicef.org/jobs/national-consultant-technical-support-for-school-dormitory-and-meal-financing-reforms-40-days-ulaanbaatar-mongolia-mongolia
+https://jobs.unicef.org/jobs/high-net-worth-individual-engagement-consultant-gcc-gulf-area-office-gao-4-months-office-based-with-travel-saudi-arabia
 
-Public Partnership Intern: Asia-Pacific Pillar Office in Tokyo - UNICEF
-[rules 1] location unspecified; title: intern
-https://jobs.unicef.org/jobs/public-partnership-intern-asia-pacific-pillar-office-in-tokyo-japan-8cb0bfd3-e0a4-4cbc-b72a-bd14661b231e
+Executive Associate (G-6), FT, #001139, Addis Ababa – Ethiopia (ESAR) - UNICEF
+[rules 1] location unspecified; title: associate
+https://jobs.unicef.org/jobs/executive-associate-g-6-ft-001139-addis-ababa-ethiopia-esar-ethiopia
 
-Program Associate Fairer Fields Remote United States Full Time USD $65,000 - $80,000 / year - Idealist
-[rules 1] location unspecified; title: associate, program associate
-https://www.idealist.org/en/nonprofit-job/15c5a8cd1881410da241b262c9f6abb3-program-associate-fairer-fields-washington
-
-Program Associate - Remote Impact
-[rules 1] location unspecified; title: associate, program associate
-https://remoteimpact.org/jobs/program-associate-fairer-fields/
-
-ICT Assistant - ImpactRoles
+Government Relations Assistant Center for US Global Leadership Hybrid Washington, DC Full Time USD $45,000 - $48,000 / year - Idealist
 [rules 1] location unspecified; title: assistant
-https://impactroles.org/jobs/ict-assistant-at-iom-24525
+https://www.idealist.org/en/nonprofit-job/e6d41a6286fa432f914c12fc834a0550-government-relations-assistant-center-for-us-global-leadership-washington
 
-Project Officer (Common Pipeline) (P) - ImpactRoles
-[rules 1] location unspecified; title: project officer
-https://impactroles.org/jobs/project-officer-common-pipeline-p-at-iom-24585
+Administrative Assistant (Executive & Board Support) Allergy & Asthma Network Remote United States Full Time USD $80,000 - $90,000 / year - Idealist
+[rules 1] location unspecified; title: assistant
+https://www.idealist.org/en/nonprofit-job/f49b9f42d9f149beb2c2eb7afe222c58-administrative-assistant-executive-board-support-allergy-asthma-network-vienna
 
-Project Associate – Immigration and Border Governance (IBG) - ImpactRoles
-[rules 1] location unspecified; title: associate, project associate
-https://impactroles.org/jobs/project-associate-immigration-and-border-governance-ibg-at-iom-24654
-
-Teaching Fellowship - Fast Forward
-[rules 1] location unspecified; title: fellowship
-https://jobs.ffwd.org/companies/joy-education/jobs/103565370-teaching-fellowship#content
-
-Graphic Design Intern - Fast Forward
-[rules 1] location unspecified; title: intern
-https://jobs.ffwd.org/companies/joy-education/jobs/103565371-graphic-design-intern#content
-
-Social Media & Communications Intern - Fast Forward
-[rules 1] location unspecified; title: intern
-https://jobs.ffwd.org/companies/joy-education/jobs/103565372-social-media-communications-intern#content
-
-Research & Cost-Effectiveness Manager, Washington - UNjobs
-[rules 1] location unspecified; title: research
-https://unjobs.org/vacancies/1797829345126
-
-Summer Intern - Product Management, Piscataway, United States - UNjobs
-[rules 1] location unspecified; title: intern
-https://unjobs.org/vacancies/1797829301552
-
-Project Assistant (Open to internal and external applicants), Hanoi - UNjobs
-[rules 1] location unspecified; title: assistant, project assistant
-https://unjobs.org/vacancies/1797840045233
-
-Project Associate – Immigration and Border Governance (IBG), Damascus - UNjobs
-[rules 1] location unspecified; title: associate, project associate
-https://unjobs.org/vacancies/1797840039798
-
-Intern – Sustainable Development - UNjobs
-[rules 1] location unspecified; title: intern
-https://unjobs.org/vacancies/1797832857115
-
-PSP Associate (E-commerce), Beijing - UNjobs
+Associate Customer Success Manager (m/f/d) - Remote Impact
 [rules 1] location unspecified; title: associate
-https://unjobs.org/vacancies/1797829443870
+https://remoteimpact.org/jobs/associate-customer-success-manager-mfd-ecoplanet/
 
-Security Associate, G6, Juba, South Sudan - UNjobs
+Methane Administrative Associate - Remote Impact
 [rules 1] location unspecified; title: associate
-https://unjobs.org/vacancies/1797829464786
+https://remoteimpact.org/jobs/methane-administrative-associate-tradewater/
 
-Consultant for Scaling –Up Access to Basic Education in Lao PDR (SABEL) Phase II End-of-Project Evaluation - EvaluationJobs
+CONSULTANCY: Global Ecosystems Atlas – Independent Final Evaluation Consultant (Phase 1) SSA-2026-GEO-8 - ImpactRoles
 [rules 1] location unspecified; title: consultant, evaluation
-https://evaluationjobs.org/jobs/consultant-for-scaling-up-access-to-basic-education-in-lao-pdr-sabel-phase-ii-end-of-project-evaluation/
+https://impactroles.org/jobs/consultancy-global-ecosystems-atlas-independent-final-evaluation-consultant-phas-38741-062356101e7c
 
-Researcher / Evaluator III - EvaluationJobs
-[rules 1] location unspecified; title: researcher, evaluator
-https://evaluationjobs.org/jobs/researcher-evaluator-iii/
+​​Project Assistant (Counter Trafficking & Criminal Justice​) - ImpactRoles
+[rules 1] location unspecified; title: assistant, project assistant
+https://impactroles.org/jobs/project-assistant-counter-trafficking-and-criminal-justice-at-iom-24587
 
-Field Assessment & Monitoring Assistant UNV - United Nations Volunteers Sri Lanka Volunteer Closes 01 Jan 2027 - StandbyRoster
-[rules 1] location unspecified; title: assistant, monitoring
-https://standbyroster.org/job/100811
+Project Associate - Migration & Development - ImpactRoles
+[rules 1] location unspecified; title: associate, project associate
+https://impactroles.org/jobs/project-associate-migration-and-development-at-iom-24679
 
-Field Assessment & Monitoring Assistant, Colombo IOM - International Organization for Migration Colombo, Sri Lanka - StandbyRoster
-[rules 1] location unspecified; title: assistant, monitoring
-https://standbyroster.org/job/100689
+Consultant - ImpactRoles
+[rules 1] location unspecified; title: consultant
+https://impactroles.org/jobs/consultant-at-iom-24670
 
-Internship - Communication UNODC - Office on Drugs and Crime Vienna, Austria Closes 27 Dec 2026 (6d left) - StandbyRoster
-[rules 1] location unspecified; title: internship
-https://standbyroster.org/job/100027
+Communications and South-South Cooperation Assistant - ImpactRoles
+[rules 1] location unspecified; title: assistant
+https://impactroles.org/jobs/communications-and-south-south-cooperation-assistant-at-unv-1784888021275095
 
-Sources: 150/205 returned listings
-Problems: The Muse (error), Google DeepMind (error), Mistral AI (error), Wantedly (error), Tech Policy Press (empty), CDT (error), CIGI (error), Observer Research Foundation (error), Takshashila Institution (error), IT for Change (error), Coursera (empty), 5Rights Foundation (error), Internet Watch Foundation (error), ECPAT International (error), WeProtect Global Alliance (error), Fairplay (error), Childnet (error), Save the Children India (empty), HAQ Centre for Child Rights (error), CRY India (empty), Aarambh India (error), Cyber Peace Foundation (error), Internet Freedom Foundation (error), Teach For India (error), Pratham (error), Atlas AI Institute (error), RSIS (error), ASEAN Secretariat (empty), KISA (error), EngageMedia (error), Government Technology Agency Bhutan (error), National Commission for Women and Children Bhutan (error), Hong Kong Polytechnic University (empty), Tencent Careers (empty), FORUM-ASIA (error), Centre for Independent Journalism Malaysia (empty), Digital Rights Foundation Pakistan (error), World Vision International (error), NCAER (error), IGES Japan (error), Fairwork (error), eSafety Commissioner Australia (error), Information Commissioner's Office (error), NSPCC (empty), Civic Tech Guide Jobs (empty), Humanitaire Jobs M&E (error), GIJN Jobs (error), ISEAS Careers (error), Ashoka Tech+Society Fellowship (error), NFER Careers (error), NFER Research Associates (error), Asian Development Bank Careers (error)
+Sources: 147/205 returned listings
+Problems: The Muse (error), Google DeepMind (error), Mistral AI (error), Wantedly (error), Tech Policy Press (empty), CDT (error), ARTICLE 19 (error), CIGI (error), Observer Research Foundation (error), Takshashila Institution (error), IT for Change (error), Coursera (empty), 5Rights Foundation (error), Internet Watch Foundation (error), ECPAT International (error), WeProtect Global Alliance (error), Fairplay (error), Childnet (error), Save the Children India (empty), HAQ Centre for Child Rights (error), CRY India (empty), Aarambh India (error), Cyber Peace Foundation (error), Internet Freedom Foundation (error), Teach For India (error), Pratham (error), Atlas AI Institute (error), RSIS (error), ASEAN Secretariat (empty), KISA (error), EngageMedia (error), Government Technology Agency Bhutan (error), National Commission for Women and Children Bhutan (error), Centre for Bhutan and GNH Studies (error), Royal Civil Service Commission Bhutan (error), Hong Kong Polytechnic University (empty), Tencent Careers (empty), FORUM-ASIA (error), Centre for Independent Journalism Malaysia (empty), Digital Rights Foundation Pakistan (error), World Vision International (error), NCAER (error), IGES Japan (error), Fairwork (error), eSafety Commissioner Australia (error), Information Commissioner's Office (error), NSPCC (empty), Civic Tech Guide Jobs (empty), Humanitaire Jobs M&E (error), GIJN Jobs (error), ISEAS Careers (error), Ashoka Tech+Society Fellowship (error), NFER Careers (error), NFER Research Associates (error), Asian Development Bank Careers (error)
 Skipped (no key): ReliefWeb, Adzuna India, Jooble
