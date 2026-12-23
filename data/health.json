@@ -10,7 +10,7 @@
   "name": "RemoteOK",
   "type": "remoteok",
   "status": "ok",
-  "count": 99,
+  "count": 100,
   "error": ""
  },
  {
@@ -24,7 +24,7 @@
   "name": "Jobicy",
   "type": "jobicy",
   "status": "ok",
-  "count": 142,
+  "count": 155,
   "error": ""
  },
  {
@@ -73,7 +73,7 @@
   "name": "Anthropic",
   "type": "greenhouse",
   "status": "ok",
-  "count": 732,
+  "count": 737,
   "error": ""
  },
  {
@@ -87,35 +87,35 @@
   "name": "Mozilla",
   "type": "greenhouse",
   "status": "ok",
-  "count": 156,
+  "count": 129,
   "error": ""
  },
  {
   "name": "Wikimedia",
   "type": "greenhouse",
   "status": "ok",
-  "count": 15,
+  "count": 17,
   "error": ""
  },
  {
   "name": "OpenAI",
   "type": "ashby",
   "status": "ok",
-  "count": 893,
+  "count": 892,
   "error": ""
  },
  {
   "name": "Cohere",
   "type": "ashby",
   "status": "ok",
-  "count": 139,
+  "count": 137,
   "error": ""
  },
  {
   "name": "Perplexity",
   "type": "ashby",
   "status": "ok",
-  "count": 151,
+  "count": 148,
   "error": ""
  },
  {
@@ -171,7 +171,7 @@
   "name": "Impactpool",
   "type": "page",
   "status": "ok",
-  "count": 46,
+  "count": 49,
   "error": ""
  },
  {
@@ -269,7 +269,7 @@
   "name": "Discord",
   "type": "greenhouse",
   "status": "ok",
-  "count": 24,
+  "count": 27,
   "error": ""
  },
  {
@@ -283,7 +283,7 @@
   "name": "Pinterest",
   "type": "greenhouse",
   "status": "ok",
-  "count": 127,
+  "count": 124,
   "error": ""
  },
  {
@@ -311,7 +311,7 @@
   "name": "UNICEF",
   "type": "page",
   "status": "ok",
-  "count": 30,
+  "count": 29,
   "error": ""
  },
  {
@@ -346,7 +346,7 @@
   "name": "Common Sense Media",
   "type": "page",
   "status": "ok",
-  "count": 34,
+  "count": 33,
   "error": ""
  },
  {
@@ -424,7 +424,7 @@
   "type": "page",
   "status": "error",
   "count": 0,
-  "error": "HTTP 404 from https://www.pratham.org/careers/"
+  "error": "HTTPSConnectionPool(host='www.pratham.org', port=443): Max retries exceeded with url: /careers/ (Caused by NewConnectionError(\"HTTPSConnection(host='www.pratham.org', port=443): Failed to establish a "
  },
  {
   "name": "Central Square Foundation",
@@ -443,9 +443,9 @@
  {
   "name": "AI Asia Pacific Institute",
   "type": "page",
-  "status": "ok",
-  "count": 22,
-  "error": ""
+  "status": "error",
+  "count": 0,
+  "error": "HTTP 403 from https://aiasiapacific.org/get-involved/internships/"
  },
  {
   "name": "Atlas AI Institute",
@@ -506,8 +506,8 @@
  {
   "name": "NUS Institute of Policy Studies",
   "type": "page",
-  "status": "ok",
-  "count": 163,
+  "status": "empty",
+  "count": 0,
   "error": ""
  },
  {
@@ -548,9 +548,9 @@
  {
   "name": "Daayitwa Nepal",
   "type": "page",
-  "status": "ok",
-  "count": 15,
-  "error": ""
+  "status": "error",
+  "count": 0,
+  "error": "HTTP 403 from https://daayitwa.org/"
  },
  {
   "name": "NKIS Korea",
@@ -585,14 +585,14 @@
   "type": "page",
   "status": "error",
   "count": 0,
-  "error": "HTTPSConnectionPool(host='www.tech.gov.bt', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.tech.gov.bt', port=443): Failed to resolve 'www.tech.g"
+  "error": "HTTPSConnectionPool(host='www.tech.gov.bt', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: sel"
  },
  {
   "name": "National Commission for Women and Children Bhutan",
   "type": "page",
   "status": "error",
   "count": 0,
-  "error": "HTTPSConnectionPool(host='ncwc.gov.bt', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='ncwc.gov.bt', port=443): Failed to resolve 'ncwc.gov.bt' ([Err"
+  "error": "HTTPSConnectionPool(host='ncwc.gov.bt', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='ncwc.gov.bt', port=443) at 0x7f3fd82cee10>, 'Connection to ncw"
  },
  {
   "name": "Bhutan Media Foundation",
@@ -604,9 +604,9 @@
  {
   "name": "Centre for Bhutan and GNH Studies",
   "type": "page",
-  "status": "error",
-  "count": 0,
-  "error": "HTTPSConnectionPool(host='www.bhutanstudies.org.bt', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.bhutanstudies.org.bt', port=443): Failed to r"
+  "status": "ok",
+  "count": 37,
+  "error": ""
  },
  {
   "name": "UNFPA Bhutan",
@@ -632,9 +632,9 @@
  {
   "name": "Royal Civil Service Commission Bhutan",
   "type": "page",
-  "status": "error",
-  "count": 0,
-  "error": "HTTPSConnectionPool(host='www.rcsc.gov.bt', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.rcsc.gov.bt', port=443): Failed to resolve 'www.rcsc.g"
+  "status": "ok",
+  "count": 63,
+  "error": ""
  },
  {
   "name": "Hong Kong Productivity Council",
@@ -732,7 +732,7 @@
   "type": "page",
   "status": "error",
   "count": 0,
-  "error": "HTTP 404 from https://digitalrightsfoundation.pk/careers/"
+  "error": "HTTPSConnectionPool(host='digitalrightsfoundation.pk', port=443): Max retries exceeded with url: /careers/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='digitalrightsfoundation.pk', port=443) "
  },
  {
   "name": "Talos Network Fellowship",
@@ -765,9 +765,9 @@
  {
   "name": "Centre for Policy Research and Governance",
   "type": "page",
-  "status": "ok",
-  "count": 32,
-  "error": ""
+  "status": "error",
+  "count": 0,
+  "error": "HTTP 403 from https://www.cprgindia.org/careers/"
  },
  {
   "name": "Policy and Research Initiative",
@@ -828,9 +828,9 @@
  {
   "name": "CAPRI Taiwan",
   "type": "page",
-  "status": "ok",
-  "count": 58,
-  "error": ""
+  "status": "error",
+  "count": 0,
+  "error": "HTTP 403 from https://caprifoundation.org/"
  },
  {
   "name": "IGES Japan",
@@ -899,7 +899,7 @@
   "name": "Anthropic Economics and Policy Fellows",
   "type": "page",
   "status": "ok",
-  "count": 715,
+  "count": 718,
   "error": ""
  },
  {
@@ -926,9 +926,9 @@
  {
   "name": "Prajnya",
   "type": "page",
-  "status": "ok",
-  "count": 40,
-  "error": ""
+  "status": "error",
+  "count": 0,
+  "error": "HTTP 403 from https://www.prajnya.in/about/vacancies"
  },
  {
   "name": "Fairwork",
@@ -997,21 +997,21 @@
   "name": "Idealist Research and Social Science Jobs",
   "type": "page",
   "status": "ok",
-  "count": 65,
+  "count": 64,
   "error": ""
  },
  {
   "name": "Remote Impact",
   "type": "page",
   "status": "ok",
-  "count": 117,
+  "count": 121,
   "error": ""
  },
  {
   "name": "ImpactRoles",
   "type": "page",
   "status": "ok",
-  "count": 71,
+  "count": 70,
   "error": ""
  },
  {
@@ -1025,7 +1025,7 @@
   "name": "Fast Forward Jobs",
   "type": "page",
   "status": "ok",
-  "count": 50,
+  "count": 53,
   "error": ""
  },
  {
@@ -1039,14 +1039,14 @@
   "name": "UNjobs Monitoring and Evaluation",
   "type": "page",
   "status": "ok",
-  "count": 49,
+  "count": 50,
   "error": ""
  },
  {
   "name": "UNjobs Impact Evaluation",
   "type": "page",
   "status": "ok",
-  "count": 46,
+  "count": 47,
   "error": ""
  },
  {
@@ -1059,15 +1059,15 @@
  {
   "name": "UK Evaluation Society Jobs and Tenders",
   "type": "page",
-  "status": "ok",
-  "count": 19,
+  "status": "empty",
+  "count": 0,
   "error": ""
  },
  {
   "name": "StandbyRoster M&E",
   "type": "page",
   "status": "ok",
-  "count": 83,
+  "count": 86,
   "error": ""
  },
  {
@@ -1095,7 +1095,7 @@
   "name": "UN Careers Hub M&E",
   "type": "page",
   "status": "ok",
-  "count": 37,
+  "count": 40,
   "error": ""
  },
  {
@@ -1109,7 +1109,7 @@
   "name": "IPA Current Opportunities",
   "type": "page",
   "status": "ok",
-  "count": 89,
+  "count": 90,
   "error": ""
  },
  {
@@ -1122,9 +1122,9 @@
  {
   "name": "IDinsight Careers",
   "type": "page",
-  "status": "ok",
-  "count": 55,
-  "error": ""
+  "status": "error",
+  "count": 0,
+  "error": "HTTP 403 from https://www.idinsight.org/about/careers/"
  },
  {
   "name": "WHO Careers",
@@ -1171,8 +1171,8 @@
  {
   "name": "IFPRI Careers",
   "type": "page",
-  "status": "ok",
-  "count": 57,
+  "status": "empty",
+  "count": 0,
   "error": ""
  },
  {
@@ -1199,9 +1199,9 @@
  {
   "name": "Journo Resources Jobs",
   "type": "page",
-  "status": "ok",
-  "count": 86,
-  "error": ""
+  "status": "error",
+  "count": 0,
+  "error": "HTTPSConnectionPool(host='www.journoresources.org.uk', port=443): Max retries exceeded with url: /journalism-jobs-internships/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.journoresources"
  },
  {
   "name": "NCTJ Jobs Board",
@@ -1255,9 +1255,9 @@
  {
   "name": "On Think Tanks Jobs",
   "type": "page",
-  "status": "ok",
-  "count": 35,
-  "error": ""
+  "status": "error",
+  "count": 0,
+  "error": "HTTP 403 from https://onthinktanks.org/job/"
  },
  {
   "name": "Think Tank Calendar Opportunities",
@@ -1326,7 +1326,7 @@
   "name": "CeSIA Careers",
   "type": "page",
   "status": "ok",
-  "count": 14,
+  "count": 15,
   "error": ""
  },
  {
@@ -1339,9 +1339,9 @@
  {
   "name": "Children's Rights Alliance Careers",
   "type": "page",
-  "status": "ok",
-  "count": 34,
-  "error": ""
+  "status": "error",
+  "count": 0,
+  "error": "HTTP 403 from https://childrensrights.ie/"
  },
  {
   "name": "NSPCC Careers",
@@ -1388,9 +1388,9 @@
  {
   "name": "IDEA Development Economics Jobs",
   "type": "page",
-  "status": "ok",
-  "count": 15,
-  "error": ""
+  "status": "error",
+  "count": 0,
+  "error": "HTTPSConnectionPool(host='idea.devecon.org', port=443): Max retries exceeded with url: /jobs.html (Caused by ConnectTimeoutError(<HTTPSConnection(host='idea.devecon.org', port=443) at 0x7f3fd81c9d30>,"
  },
  {
   "name": "KDI Careers",
@@ -1402,9 +1402,9 @@
  {
   "name": "Study in Korea Job Opportunities",
   "type": "page",
-  "status": "ok",
-  "count": 59,
-  "error": ""
+  "status": "error",
+  "count": 0,
+  "error": "HTTPSConnectionPool(host='www.studyinkorea.go.kr', port=443): Max retries exceeded with url: /en/work/workInfo.do?tab=work_allJobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.studyinkore"
  },
  {
   "name": "Telum Media Journalism Jobs",
@@ -1424,7 +1424,7 @@
   "name": "JREC-IN Research Jobs",
   "type": "page",
   "status": "ok",
-  "count": 107,
+  "count": 100,
   "error": ""
  },
  {
