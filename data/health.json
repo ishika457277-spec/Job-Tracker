@@ -24,7 +24,7 @@
   "name": "Jobicy",
   "type": "jobicy",
   "status": "ok",
-  "count": 148,
+  "count": 157,
   "error": ""
  },
  {
@@ -101,14 +101,14 @@
   "name": "OpenAI",
   "type": "ashby",
   "status": "ok",
-  "count": 885,
+  "count": 878,
   "error": ""
  },
  {
   "name": "Cohere",
   "type": "ashby",
   "status": "ok",
-  "count": 139,
+  "count": 141,
   "error": ""
  },
  {
@@ -171,7 +171,7 @@
   "name": "Impactpool",
   "type": "page",
   "status": "ok",
-  "count": 48,
+  "count": 47,
   "error": ""
  },
  {
@@ -262,7 +262,7 @@
   "name": "Thorn",
   "type": "greenhouse",
   "status": "ok",
-  "count": 3,
+  "count": 5,
   "error": ""
  },
  {
@@ -276,14 +276,14 @@
   "name": "Roblox",
   "type": "greenhouse",
   "status": "ok",
-  "count": 256,
+  "count": 255,
   "error": ""
  },
  {
   "name": "Pinterest",
   "type": "greenhouse",
   "status": "ok",
-  "count": 130,
+  "count": 139,
   "error": ""
  },
  {
@@ -382,7 +382,7 @@
   "type": "page",
   "status": "error",
   "count": 0,
-  "error": "HTTP 403 from https://www.haqcrc.org/careers/"
+  "error": "HTTPSConnectionPool(host='www.haqcrc.org', port=443): Max retries exceeded with url: /careers/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.haqcrc.org', port=443) at 0x7fa604967980>, 'Con"
  },
  {
   "name": "CRY India",
@@ -542,7 +542,7 @@
   "name": "NAAMII Nepal",
   "type": "page",
   "status": "ok",
-  "count": 52,
+  "count": 53,
   "error": ""
  },
  {
@@ -592,7 +592,7 @@
   "type": "page",
   "status": "error",
   "count": 0,
-  "error": "HTTPSConnectionPool(host='ncwc.gov.bt', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='ncwc.gov.bt', port=443) at 0x7fefbf09b080>, 'Connection to ncw"
+  "error": "HTTPSConnectionPool(host='ncwc.gov.bt', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='ncwc.gov.bt', port=443) at 0x7fa604966570>, 'Connection to ncw"
  },
  {
   "name": "Bhutan Media Foundation",
@@ -877,9 +877,9 @@
  {
   "name": "Project AWARE",
   "type": "page",
-  "status": "ok",
-  "count": 7,
-  "error": ""
+  "status": "error",
+  "count": 0,
+  "error": "HTTPSConnectionPool(host='www.projectawareai.org', port=443): Read timed out. (read timeout=25)"
  },
  {
   "name": "Singapore AI Safety Hub",
@@ -1004,14 +1004,14 @@
   "name": "Remote Impact",
   "type": "page",
   "status": "ok",
-  "count": 118,
+  "count": 117,
   "error": ""
  },
  {
   "name": "ImpactRoles",
   "type": "page",
   "status": "ok",
-  "count": 71,
+  "count": 70,
   "error": ""
  },
  {
@@ -1032,7 +1032,7 @@
   "name": "UNjobs Evaluation",
   "type": "page",
   "status": "ok",
-  "count": 50,
+  "count": 51,
   "error": ""
  },
  {
@@ -1067,14 +1067,14 @@
   "name": "StandbyRoster M&E",
   "type": "page",
   "status": "ok",
-  "count": 89,
+  "count": 91,
   "error": ""
  },
  {
   "name": "StandbyRoster Research",
   "type": "page",
   "status": "ok",
-  "count": 87,
+  "count": 91,
   "error": ""
  },
  {
@@ -1095,7 +1095,7 @@
   "name": "UN Careers Hub M&E",
   "type": "page",
   "status": "ok",
-  "count": 45,
+  "count": 47,
   "error": ""
  },
  {
@@ -1200,7 +1200,7 @@
   "name": "Journo Resources Jobs",
   "type": "page",
   "status": "ok",
-  "count": 84,
+  "count": 78,
   "error": ""
  },
  {
@@ -1242,7 +1242,7 @@
   "name": "ICFJ Opportunities",
   "type": "page",
   "status": "ok",
-  "count": 48,
+  "count": 41,
   "error": ""
  },
  {
@@ -1424,7 +1424,7 @@
   "name": "JREC-IN Research Jobs",
   "type": "page",
   "status": "ok",
-  "count": 104,
+  "count": 100,
   "error": ""
  },
  {
