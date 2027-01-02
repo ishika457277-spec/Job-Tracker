@@ -24,14 +24,14 @@
   "name": "Jobicy",
   "type": "jobicy",
   "status": "ok",
-  "count": 149,
+  "count": 151,
   "error": ""
  },
  {
   "name": "Working Nomads",
   "type": "workingnomads",
   "status": "ok",
-  "count": 36,
+  "count": 35,
   "error": ""
  },
  {
@@ -73,7 +73,7 @@
   "name": "Anthropic",
   "type": "greenhouse",
   "status": "ok",
-  "count": 736,
+  "count": 737,
   "error": ""
  },
  {
@@ -171,7 +171,7 @@
   "name": "Impactpool",
   "type": "page",
   "status": "ok",
-  "count": 46,
+  "count": 44,
   "error": ""
  },
  {
@@ -276,7 +276,7 @@
   "name": "Roblox",
   "type": "greenhouse",
   "status": "ok",
-  "count": 251,
+  "count": 247,
   "error": ""
  },
  {
@@ -311,7 +311,7 @@
   "name": "UNICEF",
   "type": "page",
   "status": "ok",
-  "count": 29,
+  "count": 30,
   "error": ""
  },
  {
@@ -373,16 +373,16 @@
  {
   "name": "Save the Children India",
   "type": "page",
-  "status": "empty",
+  "status": "error",
   "count": 0,
-  "error": ""
+  "error": "HTTP 403 from https://www.savethechildren.in/careers"
  },
  {
   "name": "HAQ Centre for Child Rights",
   "type": "page",
   "status": "error",
   "count": 0,
-  "error": "HTTP 403 from https://www.haqcrc.org/careers/"
+  "error": "HTTPSConnectionPool(host='www.haqcrc.org', port=443): Max retries exceeded with url: /careers/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.haqcrc.org', port=443) at 0x7f9c63f199a0>, 'Con"
  },
  {
   "name": "CRY India",
@@ -592,7 +592,7 @@
   "type": "page",
   "status": "error",
   "count": 0,
-  "error": "HTTPSConnectionPool(host='ncwc.gov.bt', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='ncwc.gov.bt', port=443) at 0x7f3c7c577110>, 'Connection to ncw"
+  "error": "HTTPSConnectionPool(host='ncwc.gov.bt', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='ncwc.gov.bt', port=443) at 0x7f9c50d1eab0>, 'Connection to ncw"
  },
  {
   "name": "Bhutan Media Foundation",
@@ -864,7 +864,7 @@
   "name": "ISAIL Fellowship",
   "type": "page",
   "status": "ok",
-  "count": 21,
+  "count": 23,
   "error": ""
  },
  {
@@ -899,7 +899,7 @@
   "name": "Anthropic Economics and Policy Fellows",
   "type": "page",
   "status": "ok",
-  "count": 717,
+  "count": 718,
   "error": ""
  },
  {
@@ -1004,14 +1004,14 @@
   "name": "Remote Impact",
   "type": "page",
   "status": "ok",
-  "count": 123,
+  "count": 124,
   "error": ""
  },
  {
   "name": "ImpactRoles",
   "type": "page",
   "status": "ok",
-  "count": 70,
+  "count": 71,
   "error": ""
  },
  {
@@ -1067,14 +1067,14 @@
   "name": "StandbyRoster M&E",
   "type": "page",
   "status": "ok",
-  "count": 91,
+  "count": 92,
   "error": ""
  },
  {
   "name": "StandbyRoster Research",
   "type": "page",
   "status": "ok",
-  "count": 93,
+  "count": 94,
   "error": ""
  },
  {
@@ -1200,7 +1200,7 @@
   "name": "Journo Resources Jobs",
   "type": "page",
   "status": "ok",
-  "count": 67,
+  "count": 64,
   "error": ""
  },
  {
@@ -1242,7 +1242,7 @@
   "name": "ICFJ Opportunities",
   "type": "page",
   "status": "ok",
-  "count": 42,
+  "count": 40,
   "error": ""
  },
  {
